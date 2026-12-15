@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spotify Track Review v1.0</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <p class="eyebrow">Локальная проверка</p>
+      <h1>Spotify Track Review <span class="version-label">v1.0</span></h1>
+    </div>
+    <div class="top-actions">
+      <label class="button button-primary file-button">
+        Импорт JSON
+        <input id="import-file" type="file" accept=".json,.jsonl,application/json,text/plain">
+      </label>
+      <button id="export-button" class="button" type="button" disabled>Экспорт решений</button>
+      <button id="partner-export-button" class="button" type="button" disabled>Экспорт для базы</button>
+      <button id="clear-button" class="button button-quiet" type="button" disabled>Очистить прогресс</button>
+    </div>
+  </header>
+
+  <main class="app-shell">
+    <section id="empty-state" class="empty-state panel">
+      <div class="empty-icon">♫</div>
+      <h2>Загрузите результаты аудита</h2>
+      <p>Выберите JSON или JSONL с неоднозначными треками. Данные останутся в этом браузере.</p>
+      <label class="button button-primary file-button">Выбрать файл<input id="empty-import-file" type="file" accept=".json,.jsonl,application/json,text/plain"></label>
+      <p class="hint">Ожидаются поля трека, кандидатов и URL аудио. Названия полей определяются автоматически.</p>
+    </section>
+
+    <section id="review-layout" class="review-layout hidden">
+      <aside class="sidebar panel">
+        <div class="sidebar-heading">
+          <div>
+            <p class="eyebrow">Очередь проверки</p>
+            <h2 id="queue-title">Треки</h2>
+          </div>
+          <span id="track-count" class="count-badge">0</span>
+        </div>
+        <div class="progress-wrap">
+          <div class="progress-label"><span>Проверено <b id="checked-count">0</b>/<b id="total-count">0</b></span><strong id="progress-text">0%</strong></div>
+          <div class="progress-bar"><span id="progress-bar-fill"></span></div>
+          <div class="review-summary" aria-label="Сводка проверки">
+            <div class="summary-confirmed"><strong id="confirmed-count">0</strong><span>подтверждено</span></div>
+            <div class="summary-mismatch"><strong id="mismatch-count">0</strong><span>не совпало</span></div>
+            <div class="summary-manual"><strong id="manual-count">0</strong><span>найдено вручную</span></div><div class="summary-region"><strong id="region-count">0</strong><span>недоступно</span></div>
+          </div>
+        </div>
+        <div id="status-filters" class="status-filters"></div>
+        <div class="queue-search-wrap"><label class="queue-search-label" for="queue-search">Поиск по очереди</label><input id="queue-search" class="queue-search" type="search" placeholder="Название, исполнитель или ID"></div>
+        <div id="track-list" class="track-list"></div>
+      </aside>
+
+      <section class="review panel">
+        <div id="review-content"></div>
+      </section>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+﻿[
+  {
+    "id": "demo-001",
+    "title": "Сквад",
+    "artist": "Kuznetsky Squad",
+    "album": "Кузнецкий Тейп",
+    "audio_url": "https://example.com/audio/skvad.mp3",
+    "candidates": [
+      {"title": "Сквад", "artist": "Kuznetsky Squad", "album": "Кузнецкий Тейп", "url": "https://open.spotify.com/track/0000000000000000000001", "score": "98%"},
+      {"title": "Сквад", "artist": "Kuznetsky Squad", "album": "Кузнецкий Тейп (Remaster)", "url": "https://open.spotify.com/track/1111111111111111111111", "score": "91%"}
+    ]
+  },
+  {
+    "id": "demo-002",
+    "title": "Я ебал в рот (prod. by fd vadim)",
+    "artist": "Паша Техник",
+    "album": "Сингл",
+    "audio_url": "https://example.com/audio/pasha.mp3",
+    "candidates": [
+      {"title": "Я е**л в рот (prod. by fd vadim)", "artist": "Паша Техник", "album": "Сингл", "url": "https://open.spotify.com/track/2222222222222222222222", "score": "87%"},
+      {"title": "Я ебал в рот", "artist": "Паша Техник", "album": "Сингл", "url": "https://open.spotify.com/track/3333333333333333333333", "score": "84%"}
+    ]
+  },
+  {
+    "id": "demo-003",
+    "title": "Трек найден вручную",
+    "artist": "Demo Artist",
+    "album": "Demo Album",
+    "audio_url": "https://example.com/audio/manual.mp3",
+    "candidates": []
+  },
+  {"id":"demo-004","title":"Неоднозначная запись","artist":"Unknown Artist","candidates":[]},
+  {"id":"demo-005","title":"Другая версия","artist":"Demo Band","album":"Live Sessions","candidates":[]},
+  {"id":"demo-006","title":"Проверенный трек","artist":"Sample Artist","candidates":[]}
+]

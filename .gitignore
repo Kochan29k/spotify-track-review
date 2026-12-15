@@ -1,0 +1,19 @@
+# Local and private review data
+/data/
+/*decisions*.json
+/*extension*.json
+/.env
+/.env.*
+*.token
+*.secret
+
+# Local backup and packaging artifacts
+*.mojibake-backup
+*.zip
+/.DS_Store
+/Thumbs.db
+
+# Python tooling, if added later
+__pycache__/
+*.py[cod]
+.venv/
