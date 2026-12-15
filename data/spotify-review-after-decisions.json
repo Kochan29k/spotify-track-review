@@ -1,0 +1,5219 @@
+{
+  "exportedAt": "2026-12-14T18:01:31.435Z",
+  "decisions": [
+    {
+      "source_id": "45650034",
+      "title": "no war",
+      "artists": [
+        "boulevard depo",
+        "cold iemens",
+        "i61",
+        "tveth"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_18/refs/heads/main/tracks/45650034",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "4YSLCZSrIH711kjovjxe6E"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "118156455",
+      "title": "cash amp rolling papers",
+      "artists": [
+        "unicorn"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_13/refs/heads/main/tracks/118156455",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "5w95XgBmPGDsU5hqWhWOas"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "113902010",
+      "title": "вчерашнее завтра",
+      "artists": [
+        "blago white"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/113902010",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "5rwXm2wztyrmabAqAdCP96"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "48591464",
+      "title": "буду на чеку",
+      "artists": [
+        "n1nt3nd0",
+        "ноггано"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/48591464",
+      "status": "region_unavailable",
+      "spotify_id": "4wXHBYL5RrOTHhXBPwg1F2",
+      "spotify_ids": [
+        "4wXHBYL5RrOTHhXBPwg1F2",
+        "6sjRZZtuASqVyr4U6DLHVl"
+      ],
+      "alternative_spotify_urls": [
+        "https://open.spotify.com/track/6sjRZZtuASqVyr4U6DLHVl"
+      ],
+      "notes": ""
+    },
+    {
+      "source_id": "137709368",
+      "title": "браги два бидона",
+      "artists": [
+        "gorilla glu",
+        "lil naku"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/137709368",
+      "status": "manual_match",
+      "spotify_id": "0dUSYynpQkugfJ6Ic4LVKU",
+      "spotify_ids": [
+        "0dUSYynpQkugfJ6Ic4LVKU"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "36879868",
+      "title": "сквад",
+      "artists": [
+        "kuznetsky squad"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/36879868",
+      "status": "confirmed",
+      "spotify_id": "2Z5Mm9imOM9AW6AWM9Px9G",
+      "spotify_ids": [
+        "2Z5Mm9imOM9AW6AWM9Px9G"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "148421462",
+      "title": "водятся кошмары",
+      "artists": [
+        "rizza"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/148421462",
+      "status": "confirmed",
+      "spotify_id": "1iIeEooND5JHftnK0h32dP",
+      "spotify_ids": [
+        "1iIeEooND5JHftnK0h32dP"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "114603431",
+      "title": "12 лет назад",
+      "artists": [
+        "inownlove",
+        "seemee"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/114603431",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "1XkXItTnQbUnehkC9BtDXm"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "72063039",
+      "title": "хотбокс",
+      "artists": [
+        "soda luv"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/72063039",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "3LiyBbbo5Negbgq9RV9qJa"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "148716984",
+      "title": "как первый раз",
+      "artists": [
+        "платина"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/148716984",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "62EKdRsEvuJ0FQOmvrkgLB"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "93401053",
+      "title": "я ебал в рот",
+      "artists": [
+        "паша техник"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/93401053",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "5mYcbVMjePfrBpZsTYmCjK"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "150598645",
+      "title": "я люблю лин",
+      "artists": [
+        "uglystephan"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/150598645",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "5hHsnpQxpwooyCkp4OiGuS"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "25168291",
+      "title": "безумие",
+      "artists": [
+        "лсп",
+        "oxxxymiron"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_01/refs/heads/main/tracks/25168291",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "2H45fxPQJ4YwSXJiIc3iT3"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "137804024",
+      "title": "с кси брюнетка",
+      "artists": [
+        "nnoluvv"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/137804024",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "4DEfSOuRPSGHHeKexAi2q9"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "117786975",
+      "title": "2033",
+      "artists": [
+        "heronwater"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/117786975",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "7t0oORW6sUHlpmij4tv1I8"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "39439323",
+      "title": "basilisk",
+      "artists": [
+        "may wave",
+        "ameriqa",
+        "o t",
+        "ploty"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/39439323",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "7cKFpBlgbbSpaxJxAAIQZf"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "78489534",
+      "title": "солнце",
+      "artists": [
+        "слава кпсс"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/78489534",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "5rvHe6LSm5S7hc6PRe8Dhs"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "143576327",
+      "title": "трэпим утром",
+      "artists": [
+        "gorilla glu",
+        "lil naku"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/143576327",
+      "status": "manual_match",
+      "spotify_id": "3c0JFgNnP1JoQGz7GgQYJr",
+      "spotify_ids": [
+        "3c0JFgNnP1JoQGz7GgQYJr"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "70155206",
+      "title": "торчи",
+      "artists": [
+        "mayot",
+        "og buda"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_16/refs/heads/main/tracks/70155206",
+      "status": "manual_match",
+      "spotify_id": "5RPftOl38so41am9agd0Wo",
+      "spotify_ids": [
+        "5RPftOl38so41am9agd0Wo"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "90841991",
+      "title": "jump",
+      "artists": [
+        "lida"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/90841991",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "4PpK1n3sLTmm7jjTXZ52Rs"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "138413377",
+      "title": "metallica",
+      "artists": [
+        "kai angel"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/138413377",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "4BVgKn6ubgRNcBqcxiO02B"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "72897893",
+      "title": "гучи",
+      "artists": [
+        "тимати",
+        "егор крид"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_12/refs/heads/main/tracks/72897893",
+      "status": "region_unavailable",
+      "spotify_id": "0MoO1Glg9D4l3aAbUYGKD8",
+      "spotify_ids": [
+        "0MoO1Glg9D4l3aAbUYGKD8"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "113140422",
+      "title": "касание",
+      "artists": [
+        "og buda",
+        "mayot"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_13/refs/heads/main/tracks/113140422",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "5jEOORqLSqksFsYghe9O9z"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "9285156",
+      "title": "black and yellow",
+      "artists": [
+        "black and yellow"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_14/refs/heads/main/tracks/9285156",
+      "status": "manual_match",
+      "spotify_id": "5A6OHHy73AR5tLxgTc98zz",
+      "spotify_ids": [
+        "5A6OHHy73AR5tLxgTc98zz"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "119923186",
+      "title": "гикаю",
+      "artists": [
+        "og buda"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/119923186",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "59uaLMO8IXfcWxfbTwKpcs"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "66668868",
+      "title": "как делишки",
+      "artists": [
+        "gone fludd"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/66668868",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "6iiz3hwpr2cjVOy5IeJAGr"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "66668856",
+      "title": "могу пнуть это",
+      "artists": [
+        "gone fludd",
+        "i61"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_12/refs/heads/main/tracks/66668856",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "3VNg4DeJTtpA4q0w3kwZfS"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "75542881",
+      "title": "транс",
+      "artists": [
+        "kizaru",
+        "blagoiblago"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_15/refs/heads/main/tracks/75542881",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "5f4G4pX1QyMLheSmppFgLy"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "113902009",
+      "title": "водяра",
+      "artists": [
+        "blago white"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/113902009",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "1Xc1dvjSRTs1nPL95NvmTg"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "46948485",
+      "title": "четверг 4 го",
+      "artists": [
+        "пика"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_18/refs/heads/main/tracks/46948485",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "1lCUPsBvSzcPvNgyrl5qUJ"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "53256122",
+      "title": "glam",
+      "artists": [
+        "gone fludd",
+        "cakeboy"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/53256122",
+      "status": "manual_match",
+      "spotify_id": "4XEUL8uqqG6vSy3jGOA5Za",
+      "spotify_ids": [
+        "4XEUL8uqqG6vSy3jGOA5Za"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "54532129",
+      "title": "розовый блант",
+      "artists": [
+        "jubilee",
+        "эмелевская",
+        "masha hima"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_12/refs/heads/main/tracks/54532129",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "38pO4fZQBWcJ5lzryQrmB6"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "140733082",
+      "title": "мадама",
+      "artists": [
+        "натоми"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_13/refs/heads/main/tracks/140733082",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "6YsEAPFudkSfMErxSzfjDX"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "138899089",
+      "title": "дядя валера",
+      "artists": [
+        "sqftyboy"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/138899089",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "2bbslf1ivGpb3ZlM9ZzXkS"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "17926956",
+      "title": "эрогенная зона",
+      "artists": [
+        "чиж amp co"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_14/refs/heads/main/tracks/17926956",
+      "status": "manual_match",
+      "spotify_id": "1cXKRWDfkBlcvwtEvTnI7T",
+      "spotify_ids": [
+        "1cXKRWDfkBlcvwtEvTnI7T"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "52765480",
+      "title": "surname",
+      "artists": [
+        "big baby tape"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/52765480",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "5vu4YQc9QzfkKRvDGcKkOb"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "140797932",
+      "title": "scalevvizard",
+      "artists": [
+        "code80"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/140797932",
+      "status": "manual_match",
+      "spotify_id": "6tShWKskzqeRRLTifX4q1A",
+      "spotify_ids": [
+        "6tShWKskzqeRRLTifX4q1A"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "27317251",
+      "title": "гуф умер",
+      "artists": [
+        "guf",
+        "баста"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/27317251",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "3maELdlYWY4NeuCzljMe7q"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "139671870",
+      "title": "тампоны",
+      "artists": [
+        "круэлла"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/139671870",
+      "status": "region_unavailable",
+      "spotify_id": "5eCnSOZFGrYc9kQXir53yp",
+      "spotify_ids": [
+        "5eCnSOZFGrYc9kQXir53yp"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "90199334",
+      "title": "no pasarán pt 2",
+      "artists": [
+        "santiz"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/90199334",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "0Tg9xspQgawohRwwH20L0z"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "113902008",
+      "title": "t a t u ha",
+      "artists": [
+        "blago white",
+        "og buda"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/113902008",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "05x1DUerRgg9cgFxT4g2OW"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "63104735",
+      "title": "отключили свет",
+      "artists": [
+        "zovetik",
+        "nemichieff"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/63104735",
+      "status": "region_unavailable",
+      "spotify_id": "7fWdSQksnzNmumpcDDDfdM",
+      "spotify_ids": [
+        "7fWdSQksnzNmumpcDDDfdM"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "118504989",
+      "title": "trip",
+      "artists": [
+        "i61"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/118504989",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "0GeLmSiQbdkZLy48wq0X0C"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "142825477",
+      "title": "паранойя",
+      "artists": [
+        "aikko"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_18/refs/heads/main/tracks/142825477",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "77nrXECVBuh98mAVgTycke"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "81936383",
+      "title": "спиттин",
+      "artists": [
+        "og buda",
+        "mayot"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_18/refs/heads/main/tracks/81936383",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "5S1THqT5tiHvtjV0upzOK1"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "148716988",
+      "title": "на красном",
+      "artists": [
+        "платина"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/148716988",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "4KpbZvQGEcSj2Dqxn7zGsA"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "155104794",
+      "title": "zelenuyu hardstyle",
+      "artists": [
+        "s4mk"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_13/refs/heads/main/tracks/155104794",
+      "status": "region_unavailable",
+      "spotify_id": "1AnBJbQC3JSrWRzsgigz1i",
+      "spotify_ids": [
+        "1AnBJbQC3JSrWRzsgigz1i"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "73486496",
+      "title": "you and me",
+      "artists": [
+        "kizaru",
+        "smokepurpp"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_15/refs/heads/main/tracks/73486496",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "09nEJmzc9tM2OQBCr0JzTv"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "48591466",
+      "title": "чп",
+      "artists": [
+        "n1nt3nd0"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/48591466",
+      "status": "region_unavailable",
+      "spotify_id": "195XLaBInYvnJMo4fzLNql",
+      "spotify_ids": [
+        "195XLaBInYvnJMo4fzLNql"
+      ],
+      "alternative_spotify_urls": [
+        "https://open.spotify.com/track/195XLaBInYvnJMo4fzLNql"
+      ],
+      "notes": ""
+    },
+    {
+      "source_id": "52765483",
+      "title": "brigada",
+      "artists": [
+        "big baby tape"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/52765483",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "2mfGgcMLdDrzVudn3Vu7vg"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "34468521",
+      "title": "звёзды",
+      "artists": [
+        "big russian boss",
+        "young p amp h"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/34468521",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "3fPdriXwVVzlR7RIFU6i6d"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "48591458",
+      "title": "буду погибать мало дым",
+      "artists": [
+        "n1nt3nd0",
+        "qп"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_12/refs/heads/main/tracks/48591458",
+      "status": "region_unavailable",
+      "spotify_id": "26zdd3DrKKcmDFQK3zXMEt",
+      "spotify_ids": [
+        "26zdd3DrKKcmDFQK3zXMEt",
+        "1CRrHJrVmmCooM6YbwpStU"
+      ],
+      "alternative_spotify_urls": [
+        "https://open.spotify.com/track/1CRrHJrVmmCooM6YbwpStU"
+      ],
+      "notes": ""
+    },
+    {
+      "source_id": "128027859",
+      "title": "рашн стайл",
+      "artists": [
+        "предтрен"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/128027859",
+      "status": "region_unavailable",
+      "spotify_id": "5Oz7HazRSWC9YfNKjmSQ04",
+      "spotify_ids": [
+        "5Oz7HazRSWC9YfNKjmSQ04"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "113902003",
+      "title": "tha witcher",
+      "artists": [
+        "blago white"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/113902003",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "3auHQJqt6AMRTISnpsG120"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "135581791",
+      "title": "меф",
+      "artists": [
+        "zqqwer",
+        "hororof"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/135581791",
+      "status": "region_unavailable",
+      "spotify_id": "56v0G8q69Vuw93WSxSdrCd",
+      "spotify_ids": [
+        "56v0G8q69Vuw93WSxSdrCd"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "151855603",
+      "title": "мы делили апельсин",
+      "artists": [
+        "cupsize"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/151855603",
+      "status": "uncertain",
+      "spotify_id": null,
+      "spotify_ids": [],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "112956309",
+      "title": "ты lt знаешь",
+      "artists": [
+        "4n way"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_15/refs/heads/main/tracks/112956309",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "21CCkI9X8EkpnwIV9KEGyM"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "53838987",
+      "title": "на квартале",
+      "artists": [
+        "yung trappa"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/53838987",
+      "status": "region_unavailable",
+      "spotify_id": "3lbKrLClDszCXwhUVweFK2",
+      "spotify_ids": [
+        "3lbKrLClDszCXwhUVweFK2"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "70033398",
+      "title": "растаман",
+      "artists": [
+        "white hot ice"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_18/refs/heads/main/tracks/70033398",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "7AZUcsRXO2YzbcQlsM8KcT"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "44880617",
+      "title": "143",
+      "artists": [
+        "элджей"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_18/refs/heads/main/tracks/44880617",
+      "status": "region_unavailable",
+      "spotify_id": "2JkdYofxJXbZ4644HkOgLd",
+      "spotify_ids": [
+        "2JkdYofxJXbZ4644HkOgLd"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "123382745",
+      "title": "в этой траве",
+      "artists": [
+        "серега пират"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/123382745",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "4FC3B2ogUmH7TJVo9gHNZC"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "52765486",
+      "title": "balaclava",
+      "artists": [
+        "big baby tape"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/52765486",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "0mJOgZsbWgNETqYxbVMV9a"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "111458607",
+      "title": "калужский гарик",
+      "artists": [
+        "джон гарик",
+        "молодой калуга"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_13/refs/heads/main/tracks/111458607",
+      "status": "region_unavailable",
+      "spotify_id": "3yoQvf7zlk3k3vi2UNVWhv",
+      "spotify_ids": [
+        "3yoQvf7zlk3k3vi2UNVWhv"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "119689461",
+      "title": "любовь",
+      "artists": [
+        "ksb muzic"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/119689461",
+      "status": "region_unavailable",
+      "spotify_id": "6ezoo79DblPx4ubZ0Hjf1e",
+      "spotify_ids": [
+        "6ezoo79DblPx4ubZ0Hjf1e"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "109256025",
+      "title": "diss",
+      "artists": [
+        "schokk"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/109256025",
+      "status": "region_unavailable",
+      "spotify_id": "62b2RBpGbylKQoTLbCfKoH",
+      "spotify_ids": [
+        "62b2RBpGbylKQoTLbCfKoH"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "148716953",
+      "title": "о круг",
+      "artists": [
+        "платина"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/148716953",
+      "status": "manual_match",
+      "spotify_id": "13ivIwLlmicg1YnfBPZkna",
+      "spotify_ids": [
+        "13ivIwLlmicg1YnfBPZkna"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "69210960",
+      "title": "подъем",
+      "artists": [
+        "glam go",
+        "cakeboy",
+        "gone fludd",
+        "iroh"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_16/refs/heads/main/tracks/69210960",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "7jmrcNMR844q2p1OTxtpTc"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "85971524",
+      "title": "windows",
+      "artists": [
+        "seemee",
+        "mayot"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/85971524",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "4oS6FdPHC5XkwIts9DiGt1"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "48591456",
+      "title": "и тебя уже net",
+      "artists": [
+        "n1nt3nd0",
+        "qп"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_13/refs/heads/main/tracks/48591456",
+      "status": "region_unavailable",
+      "spotify_id": "61rdSTmlWKDhJNj2XemaOC",
+      "spotify_ids": [
+        "61rdSTmlWKDhJNj2XemaOC",
+        "1Ki5lYiOoB1w8GScIXIOWa"
+      ],
+      "alternative_spotify_urls": [
+        "https://open.spotify.com/track/1Ki5lYiOoB1w8GScIXIOWa"
+      ],
+      "notes": ""
+    },
+    {
+      "source_id": "118504983",
+      "title": "tranq",
+      "artists": [
+        "i61",
+        "sybyr"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/118504983",
+      "status": "manual_match",
+      "spotify_id": "0LZ7OBg8ykx9wJCbvsuRHV",
+      "spotify_ids": [
+        "0LZ7OBg8ykx9wJCbvsuRHV"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "143576329",
+      "title": "зомби апокалипсис",
+      "artists": [
+        "gorilla glu",
+        "lil naku"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/143576329",
+      "status": "manual_match",
+      "spotify_id": "7be2NQlIk1wY4Jwq9sjc7E",
+      "spotify_ids": [
+        "7be2NQlIk1wY4Jwq9sjc7E"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "50128115",
+      "title": "мулабар",
+      "artists": [
+        "gone fludd",
+        "iroh"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/50128115",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "7MJMKGH9HriFBUYahF80Ty"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "41437298",
+      "title": "строгий",
+      "artists": [
+        "jahmal tgk",
+        "vibetgk"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_12/refs/heads/main/tracks/41437298",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "50Z5ERvrQFCkN03ZQfdNnz"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "56895610",
+      "title": "идеальная причёска",
+      "artists": [
+        "glam go",
+        "cakeboy",
+        "flipper floyd",
+        "gone fludd",
+        "iroh"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_16/refs/heads/main/tracks/56895610",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "2Qpa7msx9qem48qSlUTxag"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "43528293",
+      "title": "фреймдата",
+      "artists": [
+        "gone fludd"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_15/refs/heads/main/tracks/43528293",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "30zL6NYGPqIY4H25OHkoyq"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "27323562",
+      "title": "не всё потеряно",
+      "artists": [
+        "guf",
+        "баста"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/27323562",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "1bmdHhKJQ1ev0jmuV3OZJE"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "119946332",
+      "title": "гимн шпаны",
+      "artists": [
+        "lida stream",
+        "kussia88",
+        "mafanya",
+        "derzko69",
+        "b3brina",
+        "bramo"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/119946332",
+      "status": "manual_match",
+      "spotify_id": "0mlvDXyLDSiB90fAOmEO0G",
+      "spotify_ids": [
+        "0mlvDXyLDSiB90fAOmEO0G"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "119689464",
+      "title": "изврат",
+      "artists": [
+        "ksb muzic"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/119689464",
+      "status": "manual_match",
+      "spotify_id": "6fzFYIkWPS6LvXoJeZc3s9",
+      "spotify_ids": [
+        "6fzFYIkWPS6LvXoJeZc3s9"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "146081636",
+      "title": "район торчит",
+      "artists": [
+        "ноггано"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_16/refs/heads/main/tracks/146081636",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "7DvoKsBAMBSyKy1EgIRtsA"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "43528294",
+      "title": "дрипсэт",
+      "artists": [
+        "gone fludd"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_12/refs/heads/main/tracks/43528294",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "5XceNnqjCzbfhesnyq929J"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "146446628",
+      "title": "сделал себя сам",
+      "artists": [
+        "mapt0v"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/146446628",
+      "status": "manual_match",
+      "spotify_id": "5ktnJaccf1XbHRws28PlyK",
+      "spotify_ids": [
+        "5ktnJaccf1XbHRws28PlyK"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "145749448",
+      "title": "к н 2025",
+      "artists": [
+        "не будите спящих"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/145749448",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "1sKew3TSGT1Pj9QccYdW2N",
+        "67HNa65y6RRMffGxf53ew9"
+      ],
+      "alternative_spotify_urls": [
+        "https://open.spotify.com/track/67HNa65y6RRMffGxf53ew9"
+      ],
+      "notes": ""
+    },
+    {
+      "source_id": "113964655",
+      "title": "кетаминовая",
+      "artists": [
+        "morphy"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/113964655",
+      "status": "confirmed",
+      "spotify_id": "2wh9ChKgr5X84eFJ30f2QK",
+      "spotify_ids": [
+        "2wh9ChKgr5X84eFJ30f2QK"
+      ],
+      "alternative_spotify_urls": [
+        "https://open.spotify.com/track/2wh9ChKgr5X84eFJ30f2QK"
+      ],
+      "notes": ""
+    },
+    {
+      "source_id": "106904226",
+      "title": "тебе",
+      "artists": [
+        "егор натс",
+        "никита киоссе"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_15/refs/heads/main/tracks/106904226",
+      "status": "manual_match",
+      "spotify_id": "53dYE3Y2WQr15YF7lwkGi4",
+      "spotify_ids": [
+        "53dYE3Y2WQr15YF7lwkGi4"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "85971535",
+      "title": "битбокс",
+      "artists": [
+        "seemee",
+        "og buda",
+        "ляхов григорий алексеевич"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/85971535",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "2SKuXXJwxCOMUQAbFdO4QE"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "49344615",
+      "title": "вечера на хуторе близ дыбенко",
+      "artists": [
+        "гарри топор",
+        "тони раут"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/49344615",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "1Y0qJu3TW5CJ8zLakKPDsG"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "42601865",
+      "title": "метамфетамир",
+      "artists": [
+        "johnyboy"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_13/refs/heads/main/tracks/42601865",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "7ooB4PcR3TYuhkgdUvKTDO"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "113902014",
+      "title": "через глаза родителей",
+      "artists": [
+        "blago white"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/113902014",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "1YaGA1Neww54O4NT9vpNPS"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "150988063",
+      "title": "sad girl x",
+      "artists": [
+        "sati akura"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/150988063",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "2Sm5a0hbh1ZIutPegtMeKX"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "104242343",
+      "title": "грусть 2",
+      "artists": [
+        "og buda",
+        "mayot"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_14/refs/heads/main/tracks/104242343",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "08Pft7ygvWWONeTqvWVNfO"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "113502393",
+      "title": "ochen mila",
+      "artists": [
+        "лиззз"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/113502393",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "7e9udSt9PIlie6A9v71a0o"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "110058012",
+      "title": "7д",
+      "artists": [
+        "ksenon",
+        "бемон",
+        "anny lexx",
+        "osobenniy",
+        "stephan pie",
+        "uker"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/110058012",
+      "status": "manual_match",
+      "spotify_id": "0zievY3zNG5aUqQFOFKgiY",
+      "spotify_ids": [
+        "0zievY3zNG5aUqQFOFKgiY"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "48591459",
+      "title": "пуля на вылет",
+      "artists": [
+        "n1nt3nd0",
+        "qп"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/48591459",
+      "status": "region_unavailable",
+      "spotify_id": "7ELvXqhclqUcVqSNfWL6BX",
+      "spotify_ids": [
+        "7ELvXqhclqUcVqSNfWL6BX",
+        "2rt2eCcCuZVpFNb2zXiaHo"
+      ],
+      "alternative_spotify_urls": [
+        "https://open.spotify.com/track/2rt2eCcCuZVpFNb2zXiaHo"
+      ],
+      "notes": ""
+    },
+    {
+      "source_id": "114896396",
+      "title": "xxxrystals",
+      "artists": [
+        "never die"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_12/refs/heads/main/tracks/114896396",
+      "status": "uncertain",
+      "spotify_id": null,
+      "spotify_ids": [],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "89097071",
+      "title": "карма",
+      "artists": [
+        "lildrughill"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_18/refs/heads/main/tracks/89097071",
+      "status": "manual_match",
+      "spotify_id": "04qJ3j4pET9v1uEB8PCzMo",
+      "spotify_ids": [
+        "04qJ3j4pET9v1uEB8PCzMo"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "84106658",
+      "title": "артем каче",
+      "artists": [
+        "саша скул"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/84106658",
+      "status": "manual_match",
+      "spotify_id": "1LL1bqfBsjDbYApvHtVW6x",
+      "spotify_ids": [
+        "1LL1bqfBsjDbYApvHtVW6x"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "110132825",
+      "title": "юзаю твоё фото",
+      "artists": [
+        "morphy"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/110132825",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "7EGR6nz4WzJVcSJ1nyLpGL"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "45239756",
+      "title": "1000 shells",
+      "artists": [
+        "big baby tape",
+        "loco og rocka"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/45239756",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "2FY1IlminwSFudBXSx2fbR"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "109332240",
+      "title": "в миноре",
+      "artists": [
+        "heronwater"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/109332240",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "2goAQ8hDRwXhZqps5QVnHh",
+        "36gtNZAzQMGATlCgrDAkrG"
+      ],
+      "alternative_spotify_urls": [
+        "https://open.spotify.com/track/2goAQ8hDRwXhZqps5QVnHh",
+        "https://open.spotify.com/track/36gtNZAzQMGATlCgrDAkrG"
+      ],
+      "notes": ""
+    },
+    {
+      "source_id": "103844893",
+      "title": "glo",
+      "artists": [
+        "scally milano"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/103844893",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "1BhSzWhiY5lSeUTWFf7oDC"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "113902015",
+      "title": "what do you love",
+      "artists": [
+        "blago white",
+        "mg zea"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/113902015",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "0jXnYIghi1bWdxXDL4Xa8x"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "56895615",
+      "title": "новый хит",
+      "artists": [
+        "glam go",
+        "cakeboy",
+        "flipper floyd",
+        "iroh"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_16/refs/heads/main/tracks/56895615",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "0kQ0A6D6mzQUAVWYaCnScq"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "146626890",
+      "title": "уухуу",
+      "artists": [
+        "vacío",
+        "пошлая молли"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/146626890",
+      "status": "region_unavailable",
+      "spotify_id": null,
+      "spotify_ids": [
+        "1C7FQCV0xghWTc3XiVTq4P"
+      ],
+      "alternative_spotify_urls": [
+        "https://open.spotify.com/track/1C7FQCV0xghWTc3XiVTq4P"
+      ],
+      "notes": ""
+    },
+    {
+      "source_id": "39439318",
+      "title": "mr bando",
+      "artists": [
+        "may wave",
+        "ameriqa",
+        "o t",
+        "rari"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/39439318",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "62rMm2VCJxAnxoumvIILnv"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "113902013",
+      "title": "дарья",
+      "artists": [
+        "blago white",
+        "andro",
+        "джиган"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/113902013",
+      "status": "confirmed",
+      "spotify_id": "1ICrIzUWPfd75FXQQqKDkx",
+      "spotify_ids": [
+        "1ICrIzUWPfd75FXQQqKDkx"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "157367844",
+      "title": "swagfollowmygain",
+      "artists": [
+        "amnes1a"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_13/refs/heads/main/tracks/157367844",
+      "status": "uncertain",
+      "spotify_id": null,
+      "spotify_ids": [],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "27323574",
+      "title": "дома",
+      "artists": [
+        "guf",
+        "ба"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/27323574",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "2Vd2Vxv17KW31819Y1WIJG"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "40345279",
+      "title": "white trash",
+      "artists": [
+        "boulevard depo",
+        "лауд"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/40345279",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "4jkOvuIZP2Pikt5BLVtGcq"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "118504981",
+      "title": "destroylife",
+      "artists": [
+        "i61",
+        "basic boy"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/118504981",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "2AudUelg9DBxcL0jTu2EAc"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "148716956",
+      "title": "дом",
+      "artists": [
+        "платина",
+        "plohoyparen"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_16/refs/heads/main/tracks/148716956",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "5QUS9YTqpcjFbPZh2Rvalf"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "30212997",
+      "title": "трэп хата",
+      "artists": [
+        "yanix",
+        "atl"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/30212997",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "18PfjGbeWbadWdC7djNxgM"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "136602351",
+      "title": "ночной город",
+      "artists": [
+        "grandsam"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_12/refs/heads/main/tracks/136602351",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "645TmgxgHR9vEKsc868USK"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "119057930",
+      "title": "я все",
+      "artists": [
+        "кишлак"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/119057930",
+      "status": "manual_match",
+      "spotify_id": "5flmWWmfZeW6igExabUCC1",
+      "spotify_ids": [
+        "5flmWWmfZeW6igExabUCC1"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "150853439",
+      "title": "ineedfood",
+      "artists": [
+        "anonymous ember"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/150853439",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "1mDVfjKQMICdmPsxzc0l2Q"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "59891179",
+      "title": "крёстный",
+      "artists": [
+        "white punk"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_11/refs/heads/main/tracks/59891179",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "2aFRo1DVdurbKwNjHOqiOz"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "66649149",
+      "title": "moonwork",
+      "artists": [
+        "boulevard depo",
+        "basic boy"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_14/refs/heads/main/tracks/66649149",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "6GxneRFCEKoQkXlW0c5qYm"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "110263534",
+      "title": "романтично",
+      "artists": [
+        "uglystephan"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/110263534",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "7cENTAXDlNYPTxAe4JoU6d",
+        "4olO7c8kNBACOtk4NNN8rg"
+      ],
+      "alternative_spotify_urls": [
+        "https://open.spotify.com/track/7cENTAXDlNYPTxAe4JoU6d",
+        "https://open.spotify.com/track/4olO7c8kNBACOtk4NNN8rg"
+      ],
+      "notes": ""
+    },
+    {
+      "source_id": "138778164",
+      "title": "отчим",
+      "artists": [
+        "ksb muzic"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/138778164",
+      "status": "manual_match",
+      "spotify_id": "13e6VdBygKpAiVYThUBrKV",
+      "spotify_ids": [
+        "13e6VdBygKpAiVYThUBrKV"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "149184359",
+      "title": "2bara",
+      "artists": [
+        "lil krystalll"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_13/refs/heads/main/tracks/149184359",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "5nr94CYeQeFNaSA8Do9WHD"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "123214892",
+      "title": "ангел",
+      "artists": [
+        "юпи",
+        "fortuna 812"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/123214892",
+      "status": "manual_match",
+      "spotify_id": "3Pp5IGErMSDTKxAvM8XGaT",
+      "spotify_ids": [
+        "3Pp5IGErMSDTKxAvM8XGaT"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "93998025",
+      "title": "scarface",
+      "artists": [
+        "moron"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_12/refs/heads/main/tracks/93998025",
+      "status": "region_unavailable",
+      "spotify_id": "7bwyLRx78jNTYiGZwU5YK2",
+      "spotify_ids": [
+        "7bwyLRx78jNTYiGZwU5YK2"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "149184350",
+      "title": "x",
+      "artists": [
+        "lil krystalll"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_16/refs/heads/main/tracks/149184350",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "1qSxv8wlJOAJ9h29yiG9Bw"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "39439315",
+      "title": "s2",
+      "artists": [
+        "may wave",
+        "ameriqa"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/39439315",
+      "status": "manual_match",
+      "spotify_id": "5BGvfCfRIqY1biIBkYg4wj",
+      "spotify_ids": [
+        "5BGvfCfRIqY1biIBkYg4wj"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "113902012",
+      "title": "кайфим",
+      "artists": [
+        "blago white"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/113902012",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "38Z7qcOQ4FX9J9dMH8pwM4"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "40254858",
+      "title": "сегодня воскресенье",
+      "artists": [
+        "шары"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/40254858",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "3dJq14z6X3CRujEO1WKjm0"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "148716996",
+      "title": "сердце для ш",
+      "artists": [
+        "платина"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/148716996",
+      "status": "confirmed",
+      "spotify_id": "5q5LkoyUzpD5270U7eYhee",
+      "spotify_ids": [
+        "5q5LkoyUzpD5270U7eYhee",
+        "5XlBwrzkl4FQQZlgjhlAXR"
+      ],
+      "alternative_spotify_urls": [
+        "https://open.spotify.com/track/5XlBwrzkl4FQQZlgjhlAXR",
+        "https://open.spotify.com/track/5q5LkoyUzpD5270U7eYhee"
+      ],
+      "notes": ""
+    },
+    {
+      "source_id": "38180459",
+      "title": "крэк 1",
+      "artists": [
+        "markul"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_13/refs/heads/main/tracks/38180459",
+      "status": "manual_match",
+      "spotify_id": "6RAsodXdSPGpSpiiLVL9DQ",
+      "spotify_ids": [
+        "6RAsodXdSPGpSpiiLVL9DQ"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "56895611",
+      "title": "интеллект",
+      "artists": [
+        "glam go",
+        "cakeboy",
+        "flipper floyd",
+        "gone fludd",
+        "iroh"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_15/refs/heads/main/tracks/56895611",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "3wDkWhMhKwhOdO7vwXs18A"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "68074224",
+      "title": "не прут колёса",
+      "artists": [
+        "kunteynir"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/68074224",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "6xhos61o07I2h0xl9JKKR1"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "57340475",
+      "title": "кодеиновый рай",
+      "artists": [
+        "гнилаялирика"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_18/refs/heads/main/tracks/57340475",
+      "status": "manual_match",
+      "spotify_id": "6ryLk7nA0goxz0kpuQGvmE",
+      "spotify_ids": [
+        "6ryLk7nA0goxz0kpuQGvmE"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "90199336",
+      "title": "tgg",
+      "artists": [
+        "santiz"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/90199336",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "2XDqQ7yaI22nFqQnztHgMQ"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "56895609",
+      "title": "горячо",
+      "artists": [
+        "glam go",
+        "cakeboy",
+        "flipper floyd",
+        "gone fludd",
+        "iroh"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_16/refs/heads/main/tracks/56895609",
+      "status": "manual_match",
+      "spotify_id": "2CQ6BcLIu6dcy9lxNWoN1V",
+      "spotify_ids": [
+        "2CQ6BcLIu6dcy9lxNWoN1V"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "66668858",
+      "title": "воздушный змей",
+      "artists": [
+        "gone fludd",
+        "tanya tekis"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_18/refs/heads/main/tracks/66668858",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "1oyF51bqQvxtbBQmaMuGgO"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "45551598",
+      "title": "к н",
+      "artists": [
+        "не будите спящих"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/45551598",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "67HNa65y6RRMffGxf53ew9"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "36271886",
+      "title": "мой героин",
+      "artists": [
+        "дмц"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_12/refs/heads/main/tracks/36271886",
+      "status": "manual_match",
+      "spotify_id": "7EFw60dmHYwu0t1PsxrifK",
+      "spotify_ids": [
+        "7EFw60dmHYwu0t1PsxrifK"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "104242342",
+      "title": "тгк",
+      "artists": [
+        "og buda"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/104242342",
+      "status": "manual_match",
+      "spotify_id": "0wnDKIo7nso0MpRNGAOhfj",
+      "spotify_ids": [
+        "0wnDKIo7nso0MpRNGAOhfj"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "113794371",
+      "title": "брось меня",
+      "artists": [
+        "lonely blaze"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_14/refs/heads/main/tracks/113794371",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "1fsk328uNQqohCJDq7HJFc"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "131240175",
+      "title": "я в таблетках",
+      "artists": [
+        "нэнси холод"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_12/refs/heads/main/tracks/131240175",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "3AmDR4zW7qQ1F0l4sTZloy"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "105382848",
+      "title": "бабара",
+      "artists": [
+        "mayot",
+        "seemee"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_13/refs/heads/main/tracks/105382848",
+      "status": "manual_match",
+      "spotify_id": "5R7N2ZhEdtwn3vYF1Kv6Kd",
+      "spotify_ids": [
+        "5R7N2ZhEdtwn3vYF1Kv6Kd"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "36142276",
+      "title": "ой",
+      "artists": [
+        "kunteynir",
+        "158"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/36142276",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "6ur6vZtjNXV2iQ1V0Sun8c"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "110023314",
+      "title": "твоего тепла",
+      "artists": [
+        "mayot",
+        "fendiglock"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/110023314",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "1TuEMTnhfbbe9qT1OLgro2"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "106476809",
+      "title": "феерия",
+      "artists": [
+        "may wave",
+        "gone fludd"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_01/refs/heads/main/tracks/106476809",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "6R2OiN1gZyOdXhWIXANBp5"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "137472446",
+      "title": "таблетки",
+      "artists": [
+        "голодный"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/137472446",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "226f8Xp57S5smoh4UbdSgQ"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "113902005",
+      "title": "лунтик",
+      "artists": [
+        "blago white"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/113902005",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "78HYIha0eQdL9y8ehVCY4v"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "136404135",
+      "title": "школа не нужна",
+      "artists": [
+        "пошлая молли"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/136404135",
+      "status": "manual_match",
+      "spotify_id": "0nZtJM5L58QnYShKW9dCle",
+      "spotify_ids": [
+        "0nZtJM5L58QnYShKW9dCle"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "45468214",
+      "title": "сид и нэнси",
+      "artists": [
+        "йорш"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/45468214",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "098bbuofwI9eiivAAgkYcG"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "36623736",
+      "title": "с другой планеты feat superior cat proteus",
+      "artists": [
+        "gone fludd",
+        "m00nchild",
+        "superior cat proteus"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_16/refs/heads/main/tracks/36623736",
+      "status": "manual_match",
+      "spotify_id": "5e91vUi9qNL3WcjN5kYm5N",
+      "spotify_ids": [
+        "5e91vUi9qNL3WcjN5kYm5N"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "144622062",
+      "title": "скидка",
+      "artists": [
+        "тёмный принц"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/144622062",
+      "status": "manual_match",
+      "spotify_id": "5uqv0TFYGEDstdwbjaOaCK",
+      "spotify_ids": [
+        "5uqv0TFYGEDstdwbjaOaCK"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "40345286",
+      "title": "hot wheels",
+      "artists": [
+        "boulevard depo",
+        "hot sugar"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/40345286",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "6ustl54iGfVeK8J10EnUem"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "53586382",
+      "title": "блант дую",
+      "artists": [
+        "yung trappa"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/53586382",
+      "status": "region_unavailable",
+      "spotify_id": "59i6qwemBkzBOw3JMxEIBk",
+      "spotify_ids": [
+        "59i6qwemBkzBOw3JMxEIBk"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "50400502",
+      "title": "амфетовитаминовая война",
+      "artists": [
+        "мукка"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/50400502",
+      "status": "manual_match",
+      "spotify_id": "4CUMy0B11qPqTVOu34amxs",
+      "spotify_ids": [
+        "4CUMy0B11qPqTVOu34amxs"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "120805927",
+      "title": "заправка",
+      "artists": [
+        "madk1d"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/120805927",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "1V1kPp83Y3udzGoGtiW38Z"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "53731895",
+      "title": "мэйд ин чайна",
+      "artists": [
+        "anbu 42 x весна"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_12/refs/heads/main/tracks/53731895",
+      "status": "manual_match",
+      "spotify_id": "1G9h7uynx4RDuCrWfZhbYe",
+      "spotify_ids": [
+        "1G9h7uynx4RDuCrWfZhbYe"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "36161917",
+      "title": "к солнцу",
+      "artists": [
+        "kunteynir",
+        "sptsh",
+        "труман"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/36161917",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "0vHm0hfme2hHErkc8cFm3K"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "39439321",
+      "title": "героин",
+      "artists": [
+        "may wave",
+        "ameriqa",
+        "пика"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/39439321",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "1LK4Llr0Ck2Bs70hZRAsQo"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "87117636",
+      "title": "puff",
+      "artists": [
+        "егор крид",
+        "mayot"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/87117636",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "56oCqAlqxfRNMBDDtq395J"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "119689460",
+      "title": "15",
+      "artists": [
+        "ksb muzic"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/119689460",
+      "status": "region_unavailable",
+      "spotify_id": "4dMz1l9llfBKVTjaOVcpxX",
+      "spotify_ids": [
+        "4dMz1l9llfBKVTjaOVcpxX"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "136272297",
+      "title": "indiana",
+      "artists": [
+        "9mice"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/136272297",
+      "status": "uncertain",
+      "spotify_id": "https://open.spotify.com/episode/2sqZbjudsLLYYg1W8erTPs?si=t0ydAc3lQ7WpzJA6pgnxow",
+      "spotify_ids": [],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "66668860",
+      "title": "алмаз сознания",
+      "artists": [
+        "gone fludd",
+        "thomas mraz"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_12/refs/heads/main/tracks/66668860",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "3PZyfy1vGTwY2OsNLpTexX"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "104418977",
+      "title": "не сегодня",
+      "artists": [
+        "dima roux",
+        "pharaoh"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_13/refs/heads/main/tracks/104418977",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "6ftjZvK4SqxGDMNMjPQNsP"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "113902006",
+      "title": "stakon",
+      "artists": [
+        "blago white",
+        "polyana"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/113902006",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "4zNQmU8s15ZO7zwcliWuXf"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "62666619",
+      "title": "копер",
+      "artists": [
+        "104",
+        "qurt"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_11/refs/heads/main/tracks/62666619",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "6sT6STHAx8IZoG4bahHOwv"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "113140423",
+      "title": "сердце 3 время",
+      "artists": [
+        "og buda"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/113140423",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "1algvpQwbcPhodhtR1f3G5"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "112956308",
+      "title": "lit",
+      "artists": [
+        "4n way",
+        "august",
+        "jughead",
+        "tweyes",
+        "kinderlil"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_15/refs/heads/main/tracks/112956308",
+      "status": "manual_match",
+      "spotify_id": "56huOXBofBhKOG9IihIvAa",
+      "spotify_ids": [
+        "56huOXBofBhKOG9IihIvAa"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "131971598",
+      "title": "кислота x x",
+      "artists": [
+        "clout"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/131971598",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "1h2qosvaRigkiY5d69lh2l"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "148716901",
+      "title": "на красном",
+      "artists": [
+        "платина"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/148716901",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "4KpbZvQGEcSj2Dqxn7zGsA",
+        "0IGpcSDUphd6INuaIRvWux",
+        "6t1ODAVbCVRQas6OyaGXQP"
+      ],
+      "alternative_spotify_urls": [
+        "https://open.spotify.com/track/0IGpcSDUphd6INuaIRvWux",
+        "https://open.spotify.com/track/6t1ODAVbCVRQas6OyaGXQP"
+      ],
+      "notes": ""
+    },
+    {
+      "source_id": "28123190",
+      "title": "опиум для никого",
+      "artists": [
+        "агата кристи"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_14/refs/heads/main/tracks/28123190",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "41bisICuTo0Ve5d7wHaXl9",
+        "5vpmqS4ANHazQqV3m8zNNd",
+        "2FcsQBz9nG1Wxy6ZR26cX8",
+        "3V4HrSsdgqaXb5Y8vSwTU9"
+      ],
+      "alternative_spotify_urls": [
+        "https://open.spotify.com/track/5vpmqS4ANHazQqV3m8zNNd",
+        "https://open.spotify.com/track/2FcsQBz9nG1Wxy6ZR26cX8",
+        "https://open.spotify.com/track/3V4HrSsdgqaXb5Y8vSwTU9"
+      ],
+      "notes": ""
+    },
+    {
+      "source_id": "113902004",
+      "title": "хорош",
+      "artists": [
+        "blago white"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/113902004",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "4wVHQLY6BF1GavzoWarDRW"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "123214893",
+      "title": "ангел",
+      "artists": [
+        "юпи",
+        "fortuna 812"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/123214893",
+      "status": "manual_match",
+      "spotify_id": "5I0BzYP4to7DG39XPl3ZQw",
+      "spotify_ids": [
+        "5I0BzYP4to7DG39XPl3ZQw"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "152396542",
+      "title": "lin ansty",
+      "artists": [
+        "пошлая молли"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/152396542",
+      "status": "manual_match",
+      "spotify_id": "5vGLkgEokcxOp3wvrLJ3fX",
+      "spotify_ids": [
+        "5vGLkgEokcxOp3wvrLJ3fX"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "55866315",
+      "title": "хуже",
+      "artists": [
+        "saluki",
+        "rocket"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_12/refs/heads/main/tracks/55866315",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "2xCYHri1dsHur0f6EFie7c"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "113902011",
+      "title": "выше",
+      "artists": [
+        "blago white",
+        "lovv66",
+        "молодой платон"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/113902011",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "1yk3sytBSqLYvxtJQYplcn",
+        "6QTeExzeEuySttxy0D8R8o"
+      ],
+      "alternative_spotify_urls": [
+        "https://open.spotify.com/track/1yk3sytBSqLYvxtJQYplcn",
+        "https://open.spotify.com/track/6QTeExzeEuySttxy0D8R8o"
+      ],
+      "notes": ""
+    },
+    {
+      "source_id": "134575495",
+      "title": "вверх вниз влево вправо",
+      "artists": [
+        "baby melo"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/134575495",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "25UjdS914HA17t6ee2JEaV",
+        "1OzwQuadxE1PesmKf3PwEt",
+        "5ilSQU7mpiA3LNjr6fNBBl"
+      ],
+      "alternative_spotify_urls": [
+        "https://open.spotify.com/track/25UjdS914HA17t6ee2JEaV",
+        "https://open.spotify.com/track/1OzwQuadxE1PesmKf3PwEt",
+        "https://open.spotify.com/track/5ilSQU7mpiA3LNjr6fNBBl"
+      ],
+      "notes": ""
+    },
+    {
+      "source_id": "113902007",
+      "title": "vadayom",
+      "artists": [
+        "blago white"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/113902007",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "7FWxWRDHO72mJe9hNhUav5"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "42976442",
+      "title": "почти всегда",
+      "artists": [
+        "kuznetsky squad"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/42976442",
+      "status": "manual_match",
+      "spotify_id": "6VwjZ1lhN2owbXl18PaC6F",
+      "spotify_ids": [
+        "6VwjZ1lhN2owbXl18PaC6F"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "145054524",
+      "title": "спать с тобой",
+      "artists": [
+        "пошлая молли"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/145054524",
+      "status": "region_unavailable",
+      "spotify_id": "1tq98v7qOFCmHQ9ew4HeJF",
+      "spotify_ids": [
+        "1tq98v7qOFCmHQ9ew4HeJF"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "106574623",
+      "title": "beggin",
+      "artists": [
+        "maladoy prince"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/106574623",
+      "status": "manual_match",
+      "spotify_id": "71LOCM8rOjPtFMJNaAcbBS",
+      "spotify_ids": [
+        "71LOCM8rOjPtFMJNaAcbBS"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "135431404",
+      "title": "кутерьма",
+      "artists": [
+        "gudium",
+        "сноуфол"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_18/refs/heads/main/tracks/135431404",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "1p4thCwpGKzfG1XNWbHVFL"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    },
+    {
+      "source_id": "45439394",
+      "title": "trap medals",
+      "artists": [
+        "big baby tape",
+        "alizade",
+        "tape laflare"
+      ],
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/45439394",
+      "status": "confirmed",
+      "spotify_id": null,
+      "spotify_ids": [
+        "2d3Gktc425ZO4V7hiYLPwi"
+      ],
+      "alternative_spotify_urls": [],
+      "notes": ""
+    }
+  ],
+  "matches": [
+    {
+      "spotify_id": "4YSLCZSrIH711kjovjxe6E",
+      "yandex_id": "45650034",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_18/refs/heads/main/tracks/45650034",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "no war",
+      "artists": [
+        "boulevard depo",
+        "cold iemens",
+        "i61",
+        "tveth"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "5w95XgBmPGDsU5hqWhWOas",
+      "yandex_id": "118156455",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_13/refs/heads/main/tracks/118156455",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "cash amp rolling papers",
+      "artists": [
+        "unicorn"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "5rwXm2wztyrmabAqAdCP96",
+      "yandex_id": "113902010",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/113902010",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "вчерашнее завтра",
+      "artists": [
+        "blago white"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "4wXHBYL5RrOTHhXBPwg1F2",
+      "yandex_id": "48591464",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/48591464",
+      "match_status": "confirmed",
+      "availability": "region_unavailable",
+      "title": "буду на чеку",
+      "artists": [
+        "n1nt3nd0",
+        "ноггано"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "6sjRZZtuASqVyr4U6DLHVl",
+      "yandex_id": "48591464",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/48591464",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "буду на чеку",
+      "artists": [
+        "n1nt3nd0",
+        "ноггано"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "0dUSYynpQkugfJ6Ic4LVKU",
+      "yandex_id": "137709368",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/137709368",
+      "match_status": "manual_match",
+      "availability": "available",
+      "title": "браги два бидона",
+      "artists": [
+        "gorilla glu",
+        "lil naku"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "2Z5Mm9imOM9AW6AWM9Px9G",
+      "yandex_id": "36879868",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/36879868",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "сквад",
+      "artists": [
+        "kuznetsky squad"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "1iIeEooND5JHftnK0h32dP",
+      "yandex_id": "148421462",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/148421462",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "водятся кошмары",
+      "artists": [
+        "rizza"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "1XkXItTnQbUnehkC9BtDXm",
+      "yandex_id": "114603431",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/114603431",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "12 лет назад",
+      "artists": [
+        "inownlove",
+        "seemee"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "3LiyBbbo5Negbgq9RV9qJa",
+      "yandex_id": "72063039",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/72063039",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "хотбокс",
+      "artists": [
+        "soda luv"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "62EKdRsEvuJ0FQOmvrkgLB",
+      "yandex_id": "148716984",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/148716984",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "как первый раз",
+      "artists": [
+        "платина"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "5mYcbVMjePfrBpZsTYmCjK",
+      "yandex_id": "93401053",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/93401053",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "я ебал в рот",
+      "artists": [
+        "паша техник"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "5hHsnpQxpwooyCkp4OiGuS",
+      "yandex_id": "150598645",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/150598645",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "я люблю лин",
+      "artists": [
+        "uglystephan"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "2H45fxPQJ4YwSXJiIc3iT3",
+      "yandex_id": "25168291",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_01/refs/heads/main/tracks/25168291",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "безумие",
+      "artists": [
+        "лсп",
+        "oxxxymiron"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "4DEfSOuRPSGHHeKexAi2q9",
+      "yandex_id": "137804024",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/137804024",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "с кси брюнетка",
+      "artists": [
+        "nnoluvv"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "7t0oORW6sUHlpmij4tv1I8",
+      "yandex_id": "117786975",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/117786975",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "2033",
+      "artists": [
+        "heronwater"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "7cKFpBlgbbSpaxJxAAIQZf",
+      "yandex_id": "39439323",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/39439323",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "basilisk",
+      "artists": [
+        "may wave",
+        "ameriqa",
+        "o t",
+        "ploty"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "5rvHe6LSm5S7hc6PRe8Dhs",
+      "yandex_id": "78489534",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/78489534",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "солнце",
+      "artists": [
+        "слава кпсс"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "3c0JFgNnP1JoQGz7GgQYJr",
+      "yandex_id": "143576327",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/143576327",
+      "match_status": "manual_match",
+      "availability": "available",
+      "title": "трэпим утром",
+      "artists": [
+        "gorilla glu",
+        "lil naku"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "5RPftOl38so41am9agd0Wo",
+      "yandex_id": "70155206",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_16/refs/heads/main/tracks/70155206",
+      "match_status": "manual_match",
+      "availability": "available",
+      "title": "торчи",
+      "artists": [
+        "mayot",
+        "og buda"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "4PpK1n3sLTmm7jjTXZ52Rs",
+      "yandex_id": "90841991",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/90841991",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "jump",
+      "artists": [
+        "lida"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "4BVgKn6ubgRNcBqcxiO02B",
+      "yandex_id": "138413377",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/138413377",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "metallica",
+      "artists": [
+        "kai angel"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "0MoO1Glg9D4l3aAbUYGKD8",
+      "yandex_id": "72897893",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_12/refs/heads/main/tracks/72897893",
+      "match_status": "confirmed",
+      "availability": "region_unavailable",
+      "title": "гучи",
+      "artists": [
+        "тимати",
+        "егор крид"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "5jEOORqLSqksFsYghe9O9z",
+      "yandex_id": "113140422",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_13/refs/heads/main/tracks/113140422",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "касание",
+      "artists": [
+        "og buda",
+        "mayot"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "5A6OHHy73AR5tLxgTc98zz",
+      "yandex_id": "9285156",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_14/refs/heads/main/tracks/9285156",
+      "match_status": "manual_match",
+      "availability": "available",
+      "title": "black and yellow",
+      "artists": [
+        "black and yellow"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "59uaLMO8IXfcWxfbTwKpcs",
+      "yandex_id": "119923186",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/119923186",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "гикаю",
+      "artists": [
+        "og buda"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "6iiz3hwpr2cjVOy5IeJAGr",
+      "yandex_id": "66668868",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/66668868",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "как делишки",
+      "artists": [
+        "gone fludd"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "3VNg4DeJTtpA4q0w3kwZfS",
+      "yandex_id": "66668856",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_12/refs/heads/main/tracks/66668856",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "могу пнуть это",
+      "artists": [
+        "gone fludd",
+        "i61"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "5f4G4pX1QyMLheSmppFgLy",
+      "yandex_id": "75542881",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_15/refs/heads/main/tracks/75542881",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "транс",
+      "artists": [
+        "kizaru",
+        "blagoiblago"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "1Xc1dvjSRTs1nPL95NvmTg",
+      "yandex_id": "113902009",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/113902009",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "водяра",
+      "artists": [
+        "blago white"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "1lCUPsBvSzcPvNgyrl5qUJ",
+      "yandex_id": "46948485",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_18/refs/heads/main/tracks/46948485",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "четверг 4 го",
+      "artists": [
+        "пика"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "4XEUL8uqqG6vSy3jGOA5Za",
+      "yandex_id": "53256122",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/53256122",
+      "match_status": "manual_match",
+      "availability": "available",
+      "title": "glam",
+      "artists": [
+        "gone fludd",
+        "cakeboy"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "38pO4fZQBWcJ5lzryQrmB6",
+      "yandex_id": "54532129",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_12/refs/heads/main/tracks/54532129",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "розовый блант",
+      "artists": [
+        "jubilee",
+        "эмелевская",
+        "masha hima"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "6YsEAPFudkSfMErxSzfjDX",
+      "yandex_id": "140733082",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_13/refs/heads/main/tracks/140733082",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "мадама",
+      "artists": [
+        "натоми"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "2bbslf1ivGpb3ZlM9ZzXkS",
+      "yandex_id": "138899089",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/138899089",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "дядя валера",
+      "artists": [
+        "sqftyboy"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "1cXKRWDfkBlcvwtEvTnI7T",
+      "yandex_id": "17926956",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_14/refs/heads/main/tracks/17926956",
+      "match_status": "manual_match",
+      "availability": "available",
+      "title": "эрогенная зона",
+      "artists": [
+        "чиж amp co"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "5vu4YQc9QzfkKRvDGcKkOb",
+      "yandex_id": "52765480",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/52765480",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "surname",
+      "artists": [
+        "big baby tape"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "6tShWKskzqeRRLTifX4q1A",
+      "yandex_id": "140797932",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/140797932",
+      "match_status": "manual_match",
+      "availability": "available",
+      "title": "scalevvizard",
+      "artists": [
+        "code80"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "3maELdlYWY4NeuCzljMe7q",
+      "yandex_id": "27317251",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/27317251",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "гуф умер",
+      "artists": [
+        "guf",
+        "баста"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "5eCnSOZFGrYc9kQXir53yp",
+      "yandex_id": "139671870",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/139671870",
+      "match_status": "confirmed",
+      "availability": "region_unavailable",
+      "title": "тампоны",
+      "artists": [
+        "круэлла"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "0Tg9xspQgawohRwwH20L0z",
+      "yandex_id": "90199334",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/90199334",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "no pasarán pt 2",
+      "artists": [
+        "santiz"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "05x1DUerRgg9cgFxT4g2OW",
+      "yandex_id": "113902008",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/113902008",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "t a t u ha",
+      "artists": [
+        "blago white",
+        "og buda"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "7fWdSQksnzNmumpcDDDfdM",
+      "yandex_id": "63104735",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/63104735",
+      "match_status": "confirmed",
+      "availability": "region_unavailable",
+      "title": "отключили свет",
+      "artists": [
+        "zovetik",
+        "nemichieff"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "0GeLmSiQbdkZLy48wq0X0C",
+      "yandex_id": "118504989",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/118504989",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "trip",
+      "artists": [
+        "i61"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "77nrXECVBuh98mAVgTycke",
+      "yandex_id": "142825477",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_18/refs/heads/main/tracks/142825477",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "паранойя",
+      "artists": [
+        "aikko"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "5S1THqT5tiHvtjV0upzOK1",
+      "yandex_id": "81936383",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_18/refs/heads/main/tracks/81936383",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "спиттин",
+      "artists": [
+        "og buda",
+        "mayot"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "1AnBJbQC3JSrWRzsgigz1i",
+      "yandex_id": "155104794",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_13/refs/heads/main/tracks/155104794",
+      "match_status": "confirmed",
+      "availability": "region_unavailable",
+      "title": "zelenuyu hardstyle",
+      "artists": [
+        "s4mk"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "09nEJmzc9tM2OQBCr0JzTv",
+      "yandex_id": "73486496",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_15/refs/heads/main/tracks/73486496",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "you and me",
+      "artists": [
+        "kizaru",
+        "smokepurpp"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "195XLaBInYvnJMo4fzLNql",
+      "yandex_id": "48591466",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/48591466",
+      "match_status": "confirmed",
+      "availability": "region_unavailable",
+      "title": "чп",
+      "artists": [
+        "n1nt3nd0"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "2mfGgcMLdDrzVudn3Vu7vg",
+      "yandex_id": "52765483",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/52765483",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "brigada",
+      "artists": [
+        "big baby tape"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "3fPdriXwVVzlR7RIFU6i6d",
+      "yandex_id": "34468521",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/34468521",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "звёзды",
+      "artists": [
+        "big russian boss",
+        "young p amp h"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "26zdd3DrKKcmDFQK3zXMEt",
+      "yandex_id": "48591458",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_12/refs/heads/main/tracks/48591458",
+      "match_status": "confirmed",
+      "availability": "region_unavailable",
+      "title": "буду погибать мало дым",
+      "artists": [
+        "n1nt3nd0",
+        "qп"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "1CRrHJrVmmCooM6YbwpStU",
+      "yandex_id": "48591458",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_12/refs/heads/main/tracks/48591458",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "буду погибать мало дым",
+      "artists": [
+        "n1nt3nd0",
+        "qп"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "5Oz7HazRSWC9YfNKjmSQ04",
+      "yandex_id": "128027859",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/128027859",
+      "match_status": "confirmed",
+      "availability": "region_unavailable",
+      "title": "рашн стайл",
+      "artists": [
+        "предтрен"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "3auHQJqt6AMRTISnpsG120",
+      "yandex_id": "113902003",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/113902003",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "tha witcher",
+      "artists": [
+        "blago white"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "56v0G8q69Vuw93WSxSdrCd",
+      "yandex_id": "135581791",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/135581791",
+      "match_status": "confirmed",
+      "availability": "region_unavailable",
+      "title": "меф",
+      "artists": [
+        "zqqwer",
+        "hororof"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "21CCkI9X8EkpnwIV9KEGyM",
+      "yandex_id": "112956309",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_15/refs/heads/main/tracks/112956309",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "ты lt знаешь",
+      "artists": [
+        "4n way"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "3lbKrLClDszCXwhUVweFK2",
+      "yandex_id": "53838987",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/53838987",
+      "match_status": "confirmed",
+      "availability": "region_unavailable",
+      "title": "на квартале",
+      "artists": [
+        "yung trappa"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "7AZUcsRXO2YzbcQlsM8KcT",
+      "yandex_id": "70033398",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_18/refs/heads/main/tracks/70033398",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "растаман",
+      "artists": [
+        "white hot ice"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "2JkdYofxJXbZ4644HkOgLd",
+      "yandex_id": "44880617",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_18/refs/heads/main/tracks/44880617",
+      "match_status": "confirmed",
+      "availability": "region_unavailable",
+      "title": "143",
+      "artists": [
+        "элджей"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "4FC3B2ogUmH7TJVo9gHNZC",
+      "yandex_id": "123382745",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/123382745",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "в этой траве",
+      "artists": [
+        "серега пират"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "0mJOgZsbWgNETqYxbVMV9a",
+      "yandex_id": "52765486",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/52765486",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "balaclava",
+      "artists": [
+        "big baby tape"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "3yoQvf7zlk3k3vi2UNVWhv",
+      "yandex_id": "111458607",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_13/refs/heads/main/tracks/111458607",
+      "match_status": "confirmed",
+      "availability": "region_unavailable",
+      "title": "калужский гарик",
+      "artists": [
+        "джон гарик",
+        "молодой калуга"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "6ezoo79DblPx4ubZ0Hjf1e",
+      "yandex_id": "119689461",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/119689461",
+      "match_status": "confirmed",
+      "availability": "region_unavailable",
+      "title": "любовь",
+      "artists": [
+        "ksb muzic"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "62b2RBpGbylKQoTLbCfKoH",
+      "yandex_id": "109256025",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/109256025",
+      "match_status": "confirmed",
+      "availability": "region_unavailable",
+      "title": "diss",
+      "artists": [
+        "schokk"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "13ivIwLlmicg1YnfBPZkna",
+      "yandex_id": "148716953",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/148716953",
+      "match_status": "manual_match",
+      "availability": "available",
+      "title": "о круг",
+      "artists": [
+        "платина"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "7jmrcNMR844q2p1OTxtpTc",
+      "yandex_id": "69210960",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_16/refs/heads/main/tracks/69210960",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "подъем",
+      "artists": [
+        "glam go",
+        "cakeboy",
+        "gone fludd",
+        "iroh"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "4oS6FdPHC5XkwIts9DiGt1",
+      "yandex_id": "85971524",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/85971524",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "windows",
+      "artists": [
+        "seemee",
+        "mayot"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "61rdSTmlWKDhJNj2XemaOC",
+      "yandex_id": "48591456",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_13/refs/heads/main/tracks/48591456",
+      "match_status": "confirmed",
+      "availability": "region_unavailable",
+      "title": "и тебя уже net",
+      "artists": [
+        "n1nt3nd0",
+        "qп"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "1Ki5lYiOoB1w8GScIXIOWa",
+      "yandex_id": "48591456",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_13/refs/heads/main/tracks/48591456",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "и тебя уже net",
+      "artists": [
+        "n1nt3nd0",
+        "qп"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "0LZ7OBg8ykx9wJCbvsuRHV",
+      "yandex_id": "118504983",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/118504983",
+      "match_status": "manual_match",
+      "availability": "available",
+      "title": "tranq",
+      "artists": [
+        "i61",
+        "sybyr"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "7be2NQlIk1wY4Jwq9sjc7E",
+      "yandex_id": "143576329",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/143576329",
+      "match_status": "manual_match",
+      "availability": "available",
+      "title": "зомби апокалипсис",
+      "artists": [
+        "gorilla glu",
+        "lil naku"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "7MJMKGH9HriFBUYahF80Ty",
+      "yandex_id": "50128115",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/50128115",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "мулабар",
+      "artists": [
+        "gone fludd",
+        "iroh"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "50Z5ERvrQFCkN03ZQfdNnz",
+      "yandex_id": "41437298",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_12/refs/heads/main/tracks/41437298",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "строгий",
+      "artists": [
+        "jahmal tgk",
+        "vibetgk"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "2Qpa7msx9qem48qSlUTxag",
+      "yandex_id": "56895610",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_16/refs/heads/main/tracks/56895610",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "идеальная причёска",
+      "artists": [
+        "glam go",
+        "cakeboy",
+        "flipper floyd",
+        "gone fludd",
+        "iroh"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "30zL6NYGPqIY4H25OHkoyq",
+      "yandex_id": "43528293",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_15/refs/heads/main/tracks/43528293",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "фреймдата",
+      "artists": [
+        "gone fludd"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "1bmdHhKJQ1ev0jmuV3OZJE",
+      "yandex_id": "27323562",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/27323562",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "не всё потеряно",
+      "artists": [
+        "guf",
+        "баста"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "0mlvDXyLDSiB90fAOmEO0G",
+      "yandex_id": "119946332",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/119946332",
+      "match_status": "manual_match",
+      "availability": "available",
+      "title": "гимн шпаны",
+      "artists": [
+        "lida stream",
+        "kussia88",
+        "mafanya",
+        "derzko69",
+        "b3brina",
+        "bramo"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "6fzFYIkWPS6LvXoJeZc3s9",
+      "yandex_id": "119689464",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/119689464",
+      "match_status": "manual_match",
+      "availability": "available",
+      "title": "изврат",
+      "artists": [
+        "ksb muzic"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "7DvoKsBAMBSyKy1EgIRtsA",
+      "yandex_id": "146081636",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_16/refs/heads/main/tracks/146081636",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "район торчит",
+      "artists": [
+        "ноггано"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "5XceNnqjCzbfhesnyq929J",
+      "yandex_id": "43528294",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_12/refs/heads/main/tracks/43528294",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "дрипсэт",
+      "artists": [
+        "gone fludd"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "5ktnJaccf1XbHRws28PlyK",
+      "yandex_id": "146446628",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/146446628",
+      "match_status": "manual_match",
+      "availability": "available",
+      "title": "сделал себя сам",
+      "artists": [
+        "mapt0v"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "1sKew3TSGT1Pj9QccYdW2N",
+      "yandex_id": "145749448",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/145749448",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "к н 2025",
+      "artists": [
+        "не будите спящих"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "2wh9ChKgr5X84eFJ30f2QK",
+      "yandex_id": "113964655",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/113964655",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "кетаминовая",
+      "artists": [
+        "morphy"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "53dYE3Y2WQr15YF7lwkGi4",
+      "yandex_id": "106904226",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_15/refs/heads/main/tracks/106904226",
+      "match_status": "manual_match",
+      "availability": "available",
+      "title": "тебе",
+      "artists": [
+        "егор натс",
+        "никита киоссе"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "2SKuXXJwxCOMUQAbFdO4QE",
+      "yandex_id": "85971535",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/85971535",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "битбокс",
+      "artists": [
+        "seemee",
+        "og buda",
+        "ляхов григорий алексеевич"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "1Y0qJu3TW5CJ8zLakKPDsG",
+      "yandex_id": "49344615",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/49344615",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "вечера на хуторе близ дыбенко",
+      "artists": [
+        "гарри топор",
+        "тони раут"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "7ooB4PcR3TYuhkgdUvKTDO",
+      "yandex_id": "42601865",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_13/refs/heads/main/tracks/42601865",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "метамфетамир",
+      "artists": [
+        "johnyboy"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "1YaGA1Neww54O4NT9vpNPS",
+      "yandex_id": "113902014",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/113902014",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "через глаза родителей",
+      "artists": [
+        "blago white"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "2Sm5a0hbh1ZIutPegtMeKX",
+      "yandex_id": "150988063",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/150988063",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "sad girl x",
+      "artists": [
+        "sati akura"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "08Pft7ygvWWONeTqvWVNfO",
+      "yandex_id": "104242343",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_14/refs/heads/main/tracks/104242343",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "грусть 2",
+      "artists": [
+        "og buda",
+        "mayot"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "7e9udSt9PIlie6A9v71a0o",
+      "yandex_id": "113502393",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/113502393",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "ochen mila",
+      "artists": [
+        "лиззз"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "0zievY3zNG5aUqQFOFKgiY",
+      "yandex_id": "110058012",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/110058012",
+      "match_status": "manual_match",
+      "availability": "available",
+      "title": "7д",
+      "artists": [
+        "ksenon",
+        "бемон",
+        "anny lexx",
+        "osobenniy",
+        "stephan pie",
+        "uker"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "7ELvXqhclqUcVqSNfWL6BX",
+      "yandex_id": "48591459",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/48591459",
+      "match_status": "confirmed",
+      "availability": "region_unavailable",
+      "title": "пуля на вылет",
+      "artists": [
+        "n1nt3nd0",
+        "qп"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "2rt2eCcCuZVpFNb2zXiaHo",
+      "yandex_id": "48591459",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/48591459",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "пуля на вылет",
+      "artists": [
+        "n1nt3nd0",
+        "qп"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "04qJ3j4pET9v1uEB8PCzMo",
+      "yandex_id": "89097071",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_18/refs/heads/main/tracks/89097071",
+      "match_status": "manual_match",
+      "availability": "available",
+      "title": "карма",
+      "artists": [
+        "lildrughill"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "1LL1bqfBsjDbYApvHtVW6x",
+      "yandex_id": "84106658",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/84106658",
+      "match_status": "manual_match",
+      "availability": "available",
+      "title": "артем каче",
+      "artists": [
+        "саша скул"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "7EGR6nz4WzJVcSJ1nyLpGL",
+      "yandex_id": "110132825",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/110132825",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "юзаю твоё фото",
+      "artists": [
+        "morphy"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "2FY1IlminwSFudBXSx2fbR",
+      "yandex_id": "45239756",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/45239756",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "1000 shells",
+      "artists": [
+        "big baby tape",
+        "loco og rocka"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "2goAQ8hDRwXhZqps5QVnHh",
+      "yandex_id": "109332240",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/109332240",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "в миноре",
+      "artists": [
+        "heronwater"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "36gtNZAzQMGATlCgrDAkrG",
+      "yandex_id": "109332240",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/109332240",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "в миноре",
+      "artists": [
+        "heronwater"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "1BhSzWhiY5lSeUTWFf7oDC",
+      "yandex_id": "103844893",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/103844893",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "glo",
+      "artists": [
+        "scally milano"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "0jXnYIghi1bWdxXDL4Xa8x",
+      "yandex_id": "113902015",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/113902015",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "what do you love",
+      "artists": [
+        "blago white",
+        "mg zea"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "0kQ0A6D6mzQUAVWYaCnScq",
+      "yandex_id": "56895615",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_16/refs/heads/main/tracks/56895615",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "новый хит",
+      "artists": [
+        "glam go",
+        "cakeboy",
+        "flipper floyd",
+        "iroh"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "1C7FQCV0xghWTc3XiVTq4P",
+      "yandex_id": "146626890",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/146626890",
+      "match_status": "confirmed",
+      "availability": "region_unavailable",
+      "title": "уухуу",
+      "artists": [
+        "vacío",
+        "пошлая молли"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "62rMm2VCJxAnxoumvIILnv",
+      "yandex_id": "39439318",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/39439318",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "mr bando",
+      "artists": [
+        "may wave",
+        "ameriqa",
+        "o t",
+        "rari"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "1ICrIzUWPfd75FXQQqKDkx",
+      "yandex_id": "113902013",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/113902013",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "дарья",
+      "artists": [
+        "blago white",
+        "andro",
+        "джиган"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "2Vd2Vxv17KW31819Y1WIJG",
+      "yandex_id": "27323574",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/27323574",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "дома",
+      "artists": [
+        "guf",
+        "ба"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "4jkOvuIZP2Pikt5BLVtGcq",
+      "yandex_id": "40345279",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/40345279",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "white trash",
+      "artists": [
+        "boulevard depo",
+        "лауд"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "2AudUelg9DBxcL0jTu2EAc",
+      "yandex_id": "118504981",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/118504981",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "destroylife",
+      "artists": [
+        "i61",
+        "basic boy"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "5QUS9YTqpcjFbPZh2Rvalf",
+      "yandex_id": "148716956",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_16/refs/heads/main/tracks/148716956",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "дом",
+      "artists": [
+        "платина",
+        "plohoyparen"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "18PfjGbeWbadWdC7djNxgM",
+      "yandex_id": "30212997",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/30212997",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "трэп хата",
+      "artists": [
+        "yanix",
+        "atl"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "645TmgxgHR9vEKsc868USK",
+      "yandex_id": "136602351",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_12/refs/heads/main/tracks/136602351",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "ночной город",
+      "artists": [
+        "grandsam"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "5flmWWmfZeW6igExabUCC1",
+      "yandex_id": "119057930",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/119057930",
+      "match_status": "manual_match",
+      "availability": "available",
+      "title": "я все",
+      "artists": [
+        "кишлак"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "1mDVfjKQMICdmPsxzc0l2Q",
+      "yandex_id": "150853439",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/150853439",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "ineedfood",
+      "artists": [
+        "anonymous ember"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "2aFRo1DVdurbKwNjHOqiOz",
+      "yandex_id": "59891179",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_11/refs/heads/main/tracks/59891179",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "крёстный",
+      "artists": [
+        "white punk"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "6GxneRFCEKoQkXlW0c5qYm",
+      "yandex_id": "66649149",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_14/refs/heads/main/tracks/66649149",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "moonwork",
+      "artists": [
+        "boulevard depo",
+        "basic boy"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "7cENTAXDlNYPTxAe4JoU6d",
+      "yandex_id": "110263534",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/110263534",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "романтично",
+      "artists": [
+        "uglystephan"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "4olO7c8kNBACOtk4NNN8rg",
+      "yandex_id": "110263534",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/110263534",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "романтично",
+      "artists": [
+        "uglystephan"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "13e6VdBygKpAiVYThUBrKV",
+      "yandex_id": "138778164",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/138778164",
+      "match_status": "manual_match",
+      "availability": "available",
+      "title": "отчим",
+      "artists": [
+        "ksb muzic"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "5nr94CYeQeFNaSA8Do9WHD",
+      "yandex_id": "149184359",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_13/refs/heads/main/tracks/149184359",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "2bara",
+      "artists": [
+        "lil krystalll"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "3Pp5IGErMSDTKxAvM8XGaT",
+      "yandex_id": "123214892",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/123214892",
+      "match_status": "manual_match",
+      "availability": "available",
+      "title": "ангел",
+      "artists": [
+        "юпи",
+        "fortuna 812"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "7bwyLRx78jNTYiGZwU5YK2",
+      "yandex_id": "93998025",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_12/refs/heads/main/tracks/93998025",
+      "match_status": "confirmed",
+      "availability": "region_unavailable",
+      "title": "scarface",
+      "artists": [
+        "moron"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "1qSxv8wlJOAJ9h29yiG9Bw",
+      "yandex_id": "149184350",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_16/refs/heads/main/tracks/149184350",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "x",
+      "artists": [
+        "lil krystalll"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "5BGvfCfRIqY1biIBkYg4wj",
+      "yandex_id": "39439315",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/39439315",
+      "match_status": "manual_match",
+      "availability": "available",
+      "title": "s2",
+      "artists": [
+        "may wave",
+        "ameriqa"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "38Z7qcOQ4FX9J9dMH8pwM4",
+      "yandex_id": "113902012",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/113902012",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "кайфим",
+      "artists": [
+        "blago white"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "3dJq14z6X3CRujEO1WKjm0",
+      "yandex_id": "40254858",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/40254858",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "сегодня воскресенье",
+      "artists": [
+        "шары"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "5q5LkoyUzpD5270U7eYhee",
+      "yandex_id": "148716996",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/148716996",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "сердце для ш",
+      "artists": [
+        "платина"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "5XlBwrzkl4FQQZlgjhlAXR",
+      "yandex_id": "148716996",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/148716996",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "сердце для ш",
+      "artists": [
+        "платина"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "6RAsodXdSPGpSpiiLVL9DQ",
+      "yandex_id": "38180459",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_13/refs/heads/main/tracks/38180459",
+      "match_status": "manual_match",
+      "availability": "available",
+      "title": "крэк 1",
+      "artists": [
+        "markul"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "3wDkWhMhKwhOdO7vwXs18A",
+      "yandex_id": "56895611",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_15/refs/heads/main/tracks/56895611",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "интеллект",
+      "artists": [
+        "glam go",
+        "cakeboy",
+        "flipper floyd",
+        "gone fludd",
+        "iroh"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "6xhos61o07I2h0xl9JKKR1",
+      "yandex_id": "68074224",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/68074224",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "не прут колёса",
+      "artists": [
+        "kunteynir"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "6ryLk7nA0goxz0kpuQGvmE",
+      "yandex_id": "57340475",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_18/refs/heads/main/tracks/57340475",
+      "match_status": "manual_match",
+      "availability": "available",
+      "title": "кодеиновый рай",
+      "artists": [
+        "гнилаялирика"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "2XDqQ7yaI22nFqQnztHgMQ",
+      "yandex_id": "90199336",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/90199336",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "tgg",
+      "artists": [
+        "santiz"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "2CQ6BcLIu6dcy9lxNWoN1V",
+      "yandex_id": "56895609",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_16/refs/heads/main/tracks/56895609",
+      "match_status": "manual_match",
+      "availability": "available",
+      "title": "горячо",
+      "artists": [
+        "glam go",
+        "cakeboy",
+        "flipper floyd",
+        "gone fludd",
+        "iroh"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "1oyF51bqQvxtbBQmaMuGgO",
+      "yandex_id": "66668858",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_18/refs/heads/main/tracks/66668858",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "воздушный змей",
+      "artists": [
+        "gone fludd",
+        "tanya tekis"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "7EFw60dmHYwu0t1PsxrifK",
+      "yandex_id": "36271886",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_12/refs/heads/main/tracks/36271886",
+      "match_status": "manual_match",
+      "availability": "available",
+      "title": "мой героин",
+      "artists": [
+        "дмц"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "0wnDKIo7nso0MpRNGAOhfj",
+      "yandex_id": "104242342",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/104242342",
+      "match_status": "manual_match",
+      "availability": "available",
+      "title": "тгк",
+      "artists": [
+        "og buda"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "1fsk328uNQqohCJDq7HJFc",
+      "yandex_id": "113794371",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_14/refs/heads/main/tracks/113794371",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "брось меня",
+      "artists": [
+        "lonely blaze"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "3AmDR4zW7qQ1F0l4sTZloy",
+      "yandex_id": "131240175",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_12/refs/heads/main/tracks/131240175",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "я в таблетках",
+      "artists": [
+        "нэнси холод"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "5R7N2ZhEdtwn3vYF1Kv6Kd",
+      "yandex_id": "105382848",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_13/refs/heads/main/tracks/105382848",
+      "match_status": "manual_match",
+      "availability": "available",
+      "title": "бабара",
+      "artists": [
+        "mayot",
+        "seemee"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "6ur6vZtjNXV2iQ1V0Sun8c",
+      "yandex_id": "36142276",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/36142276",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "ой",
+      "artists": [
+        "kunteynir",
+        "158"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "1TuEMTnhfbbe9qT1OLgro2",
+      "yandex_id": "110023314",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/110023314",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "твоего тепла",
+      "artists": [
+        "mayot",
+        "fendiglock"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "6R2OiN1gZyOdXhWIXANBp5",
+      "yandex_id": "106476809",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_01/refs/heads/main/tracks/106476809",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "феерия",
+      "artists": [
+        "may wave",
+        "gone fludd"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "226f8Xp57S5smoh4UbdSgQ",
+      "yandex_id": "137472446",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/137472446",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "таблетки",
+      "artists": [
+        "голодный"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "78HYIha0eQdL9y8ehVCY4v",
+      "yandex_id": "113902005",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/113902005",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "лунтик",
+      "artists": [
+        "blago white"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "0nZtJM5L58QnYShKW9dCle",
+      "yandex_id": "136404135",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/136404135",
+      "match_status": "manual_match",
+      "availability": "available",
+      "title": "школа не нужна",
+      "artists": [
+        "пошлая молли"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "098bbuofwI9eiivAAgkYcG",
+      "yandex_id": "45468214",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/45468214",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "сид и нэнси",
+      "artists": [
+        "йорш"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "5e91vUi9qNL3WcjN5kYm5N",
+      "yandex_id": "36623736",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_16/refs/heads/main/tracks/36623736",
+      "match_status": "manual_match",
+      "availability": "available",
+      "title": "с другой планеты feat superior cat proteus",
+      "artists": [
+        "gone fludd",
+        "m00nchild",
+        "superior cat proteus"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "5uqv0TFYGEDstdwbjaOaCK",
+      "yandex_id": "144622062",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/144622062",
+      "match_status": "manual_match",
+      "availability": "available",
+      "title": "скидка",
+      "artists": [
+        "тёмный принц"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "6ustl54iGfVeK8J10EnUem",
+      "yandex_id": "40345286",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/40345286",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "hot wheels",
+      "artists": [
+        "boulevard depo",
+        "hot sugar"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "59i6qwemBkzBOw3JMxEIBk",
+      "yandex_id": "53586382",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/53586382",
+      "match_status": "confirmed",
+      "availability": "region_unavailable",
+      "title": "блант дую",
+      "artists": [
+        "yung trappa"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "4CUMy0B11qPqTVOu34amxs",
+      "yandex_id": "50400502",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/50400502",
+      "match_status": "manual_match",
+      "availability": "available",
+      "title": "амфетовитаминовая война",
+      "artists": [
+        "мукка"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "1V1kPp83Y3udzGoGtiW38Z",
+      "yandex_id": "120805927",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/120805927",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "заправка",
+      "artists": [
+        "madk1d"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "1G9h7uynx4RDuCrWfZhbYe",
+      "yandex_id": "53731895",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_12/refs/heads/main/tracks/53731895",
+      "match_status": "manual_match",
+      "availability": "available",
+      "title": "мэйд ин чайна",
+      "artists": [
+        "anbu 42 x весна"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "0vHm0hfme2hHErkc8cFm3K",
+      "yandex_id": "36161917",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/36161917",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "к солнцу",
+      "artists": [
+        "kunteynir",
+        "sptsh",
+        "труман"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "1LK4Llr0Ck2Bs70hZRAsQo",
+      "yandex_id": "39439321",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/39439321",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "героин",
+      "artists": [
+        "may wave",
+        "ameriqa",
+        "пика"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "56oCqAlqxfRNMBDDtq395J",
+      "yandex_id": "87117636",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/87117636",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "puff",
+      "artists": [
+        "егор крид",
+        "mayot"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "4dMz1l9llfBKVTjaOVcpxX",
+      "yandex_id": "119689460",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/119689460",
+      "match_status": "confirmed",
+      "availability": "region_unavailable",
+      "title": "15",
+      "artists": [
+        "ksb muzic"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "3PZyfy1vGTwY2OsNLpTexX",
+      "yandex_id": "66668860",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_12/refs/heads/main/tracks/66668860",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "алмаз сознания",
+      "artists": [
+        "gone fludd",
+        "thomas mraz"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "6ftjZvK4SqxGDMNMjPQNsP",
+      "yandex_id": "104418977",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_13/refs/heads/main/tracks/104418977",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "не сегодня",
+      "artists": [
+        "dima roux",
+        "pharaoh"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "4zNQmU8s15ZO7zwcliWuXf",
+      "yandex_id": "113902006",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/113902006",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "stakon",
+      "artists": [
+        "blago white",
+        "polyana"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "6sT6STHAx8IZoG4bahHOwv",
+      "yandex_id": "62666619",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_11/refs/heads/main/tracks/62666619",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "копер",
+      "artists": [
+        "104",
+        "qurt"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "1algvpQwbcPhodhtR1f3G5",
+      "yandex_id": "113140423",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/113140423",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "сердце 3 время",
+      "artists": [
+        "og buda"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "56huOXBofBhKOG9IihIvAa",
+      "yandex_id": "112956308",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_15/refs/heads/main/tracks/112956308",
+      "match_status": "manual_match",
+      "availability": "available",
+      "title": "lit",
+      "artists": [
+        "4n way",
+        "august",
+        "jughead",
+        "tweyes",
+        "kinderlil"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "1h2qosvaRigkiY5d69lh2l",
+      "yandex_id": "131971598",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/131971598",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "кислота x x",
+      "artists": [
+        "clout"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "0IGpcSDUphd6INuaIRvWux",
+      "yandex_id": "148716901",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/148716901",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "на красном",
+      "artists": [
+        "платина"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "6t1ODAVbCVRQas6OyaGXQP",
+      "yandex_id": "148716901",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/148716901",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "на красном",
+      "artists": [
+        "платина"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "41bisICuTo0Ve5d7wHaXl9",
+      "yandex_id": "28123190",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_14/refs/heads/main/tracks/28123190",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "опиум для никого",
+      "artists": [
+        "агата кристи"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "5vpmqS4ANHazQqV3m8zNNd",
+      "yandex_id": "28123190",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_14/refs/heads/main/tracks/28123190",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "опиум для никого",
+      "artists": [
+        "агата кристи"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "2FcsQBz9nG1Wxy6ZR26cX8",
+      "yandex_id": "28123190",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_14/refs/heads/main/tracks/28123190",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "опиум для никого",
+      "artists": [
+        "агата кристи"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "3V4HrSsdgqaXb5Y8vSwTU9",
+      "yandex_id": "28123190",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_14/refs/heads/main/tracks/28123190",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "опиум для никого",
+      "artists": [
+        "агата кристи"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "4wVHQLY6BF1GavzoWarDRW",
+      "yandex_id": "113902004",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/113902004",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "хорош",
+      "artists": [
+        "blago white"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "5I0BzYP4to7DG39XPl3ZQw",
+      "yandex_id": "123214893",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/123214893",
+      "match_status": "manual_match",
+      "availability": "available",
+      "title": "ангел",
+      "artists": [
+        "юпи",
+        "fortuna 812"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "5vGLkgEokcxOp3wvrLJ3fX",
+      "yandex_id": "152396542",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/152396542",
+      "match_status": "manual_match",
+      "availability": "available",
+      "title": "lin ansty",
+      "artists": [
+        "пошлая молли"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "2xCYHri1dsHur0f6EFie7c",
+      "yandex_id": "55866315",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_12/refs/heads/main/tracks/55866315",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "хуже",
+      "artists": [
+        "saluki",
+        "rocket"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "1yk3sytBSqLYvxtJQYplcn",
+      "yandex_id": "113902011",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/113902011",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "выше",
+      "artists": [
+        "blago white",
+        "lovv66",
+        "молодой платон"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "6QTeExzeEuySttxy0D8R8o",
+      "yandex_id": "113902011",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/113902011",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "выше",
+      "artists": [
+        "blago white",
+        "lovv66",
+        "молодой платон"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "25UjdS914HA17t6ee2JEaV",
+      "yandex_id": "134575495",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/134575495",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "вверх вниз влево вправо",
+      "artists": [
+        "baby melo"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "1OzwQuadxE1PesmKf3PwEt",
+      "yandex_id": "134575495",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/134575495",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "вверх вниз влево вправо",
+      "artists": [
+        "baby melo"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "5ilSQU7mpiA3LNjr6fNBBl",
+      "yandex_id": "134575495",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/134575495",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "вверх вниз влево вправо",
+      "artists": [
+        "baby melo"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "7FWxWRDHO72mJe9hNhUav5",
+      "yandex_id": "113902007",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/113902007",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "vadayom",
+      "artists": [
+        "blago white"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "6VwjZ1lhN2owbXl18PaC6F",
+      "yandex_id": "42976442",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/42976442",
+      "match_status": "manual_match",
+      "availability": "available",
+      "title": "почти всегда",
+      "artists": [
+        "kuznetsky squad"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "1tq98v7qOFCmHQ9ew4HeJF",
+      "yandex_id": "145054524",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/145054524",
+      "match_status": "confirmed",
+      "availability": "region_unavailable",
+      "title": "спать с тобой",
+      "artists": [
+        "пошлая молли"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "71LOCM8rOjPtFMJNaAcbBS",
+      "yandex_id": "106574623",
+      "replacement_url": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/106574623",
+      "match_status": "manual_match",
+      "availability": "available",
+      "title": "beggin",
+      "artists": [
+        "maladoy prince"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "1p4thCwpGKzfG1XNWbHVFL",
+      "yandex_id": "135431404",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_18/refs/heads/main/tracks/135431404",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "кутерьма",
+      "artists": [
+        "gudium",
+        "сноуфол"
+      ],
+      "notes": ""
+    },
+    {
+      "spotify_id": "2d3Gktc425ZO4V7hiYLPwi",
+      "yandex_id": "45439394",
+      "replacement_url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_17/refs/heads/main/tracks/45439394",
+      "match_status": "confirmed",
+      "availability": "available",
+      "title": "trap medals",
+      "artists": [
+        "big baby tape",
+        "alizade",
+        "tape laflare"
+      ],
+      "notes": ""
+    }
+  ],
+  "conflicting_spotify_ids": [
+    "67HNa65y6RRMffGxf53ew9",
+    "4KpbZvQGEcSj2Dqxn7zGsA"
+  ]
+}

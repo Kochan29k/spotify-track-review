@@ -1,5 +1,9 @@
-# Local and private review data
-/data/
+# Local review data, except the explicitly published review example
+/data/*
+!/data/
+!/data/spotify-review-before.jsonl
+!/data/spotify-review-after-decisions.json
+!/data/spotify-review-after-partner-extension.json
 /*decisions*.json
 /*extension*.json
 /.env
