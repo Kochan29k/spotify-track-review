@@ -23,6 +23,14 @@
 
 Для проверки интерфейса используйте `examples/demo-audit.json`. Демонстрационные URL аудио намеренно не являются настоящими треками.
 
+## Скриншоты
+
+Интерфейс на демонстрационной очереди из `examples/demo-audit.json`:
+
+![Очередь проверки и прогресс](screenshots/review-overview.jpeg)
+
+![Сравнение кандидатов Spotify и решение по треку](screenshots/review-candidates.jpeg)
+
 ## Связь с AntiCensor и API-чеккером
 
 Этот инструмент можно использовать как отдельный ручной этап в проекте [AntiCensor Add-ons](https://github.com/Kochan29k/spotify-anticensor-addons). AntiCensor — расширение Spicetify для Spotify: оно подбирает аудиозамену и использует подтверждённые соответствия Spotify ID с исходным ID записи базы.
