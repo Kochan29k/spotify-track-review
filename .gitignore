@@ -10,6 +10,9 @@
 /.env.*
 *.token
 *.secret
+/tools/spotify-api-checkup/results/
+/tools/spotify-api-checkup/.env
+/tools/spotify-api-checkup/.env.*
 
 # Local backup and packaging artifacts
 *.mojibake-backup
