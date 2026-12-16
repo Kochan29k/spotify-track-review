@@ -88,4 +88,6 @@
 
 ## Проверка и границы аудита
 
-На этом этапе изменения исходников подготовлены, но ещё требуют выполнения PowerShell Parser, Pester/no-network сценариев и проверки UI в браузере на demo JSONL и реальном формате checker. Полноценный Spotify API запрос для теста не нужен; ключи и локальные результаты в тестах не использовать. Этот аудит не является юридическим заключением или live-проверкой Spotify playback.
+Выполнено перед публикацией: PowerShell Parser для обоих скриптов; mocked no-network проход checker → JSONL → enrichment; mocked восстановление строки `retry` без дубликатов; разбор demo JSON; browser smoke test demo-импорта, подтверждения кандидата, дублирующихся ID и отбрасывания `javascript:` URL. Проверены `git diff --check`, правила ignore для `.env`/`results/` и отсутствие credential-shaped assignments в публикуемом наборе файлов.
+
+Полноценные Spotify API запросы и live playback не проверялись; тесты использовали только фальшивые credentials и локальные моки. Pester-набор не добавлялся. Этот аудит не является юридическим заключением или live-проверкой Spotify playback.
