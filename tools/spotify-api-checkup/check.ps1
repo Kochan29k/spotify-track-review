@@ -46,7 +46,16 @@ function Test-ArtistMatch($SourceArtists, $SpotifyArtists) {
 }
 
 function Get-HttpStatus($ErrorRecord) {
-  try { return [int]$ErrorRecord.Exception.Response.StatusCode } catch { return 0 }
+  try {
+    $statusCode = $ErrorRecord.Exception.Response.StatusCode
+    if ($null -eq $statusCode) { return 0 }
+    try { return [Convert]::ToInt32($statusCode) } catch { }
+    $numericStatus = 0
+    if ([int]::TryParse([string]$statusCode, [ref]$numericStatus)) { return $numericStatus }
+    return 0
+  } catch {
+    return 0
+  }
 }
 
 function Invoke-SpotifyHttpRequest([string]$Method, [string]$Uri, $Headers, [string]$ContentType, [string]$Body) {
