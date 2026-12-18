@@ -27,8 +27,8 @@ if (-not $clientId -or -not $clientSecret) { throw 'Spotify credentials are miss
 
 function Invoke-SpotifyHttpRequest([string]$Method, [string]$Uri, $Headers, [string]$ContentType, [string]$Body) {
   $parameters = @{ Method = $Method; Uri = $Uri; Headers = $Headers; TimeoutSec = 30 }
-  if ($ContentType) { $parameters.ContentType = $ContentType }
-  if ($null -ne $Body) { $parameters.Body = $Body }
+  if ($PSBoundParameters.ContainsKey('ContentType') -and $ContentType) { $parameters.ContentType = $ContentType }
+  if ($PSBoundParameters.ContainsKey('Body')) { $parameters.Body = $Body }
   return Invoke-RestMethod @parameters
 }
 
