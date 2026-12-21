@@ -3,21 +3,26 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Spotify Track Review v1.1</title>
+  <title>Spotify Track Review v1.2</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="topbar">
     <div>
       <p class="eyebrow">Локальная проверка</p>
-      <h1>Spotify Track Review <span class="version-label">v1.1</span></h1>
+      <h1>Spotify Track Review <span class="version-label">v1.2</span></h1>
     </div>
     <div class="top-actions">
       <label class="button button-primary file-button">
         Импорт JSON
         <input id="import-file" type="file" accept=".json,.jsonl,application/json,text/plain">
       </label>
+      <label class="button file-button">
+        Импорт решений JSONL
+        <input id="import-decisions-file" type="file" accept=".jsonl,.json,application/json,text/plain">
+      </label>
       <button id="export-button" class="button" type="button" disabled>Экспорт решений</button>
+      <button id="contract-export-button" class="button" type="button" disabled>Экспорт решений JSONL</button>
       <button id="partner-export-button" class="button" type="button" disabled>Экспорт для базы</button>
       <button id="clear-button" class="button button-quiet" type="button" disabled>Очистить прогресс</button>
     </div>
@@ -30,6 +35,25 @@
       <p>Выберите JSON или JSONL с неоднозначными треками. Данные останутся в этом браузере.</p>
       <label class="button button-primary file-button">Выбрать файл<input id="empty-import-file" type="file" accept=".json,.jsonl,application/json,text/plain"></label>
       <p class="hint">Ожидаются поля трека, кандидатов и URL аудио. Названия полей определяются автоматически.</p>
+    </section>
+
+    <nav id="app-tabs" class="app-tabs hidden" aria-label="Разделы чеккера">
+      <button class="app-tab active" type="button" data-app-tab="review">Проверка</button>
+      <button class="app-tab" type="button" data-app-tab="player">Плеер замены</button>
+    </nav>
+
+    <section id="player-panel" class="player-panel panel hidden">
+      <p class="eyebrow">Прослушивание из базы</p>
+      <h2>Плеер аудиозамены</h2>
+      <p class="field-hint player-hint">Введите ID трека — плеер найдёт его в общей базе замен, а не только в импортированной очереди.</p>
+      <form id="replacement-lookup" class="player-lookup">
+        <label class="sr-only" for="replacement-id">ID записи в базе</label>
+        <input id="replacement-id" class="spotify-input" type="search" placeholder="ID записи в базе" autocomplete="off">
+        <button class="button button-primary" type="submit">Найти трек</button>
+      </form>
+      <div id="replacement-result" class="replacement-result" aria-live="polite">
+        <p class="no-data">Введите ID трека. Индекс общей базы загрузится при первом поиске.</p>
+      </div>
     </section>
 
     <section id="review-layout" class="review-layout hidden">
@@ -46,8 +70,8 @@
           <div class="progress-bar"><span id="progress-bar-fill"></span></div>
           <div class="review-summary" aria-label="Сводка проверки">
             <div class="summary-confirmed"><strong id="confirmed-count">0</strong><span>подтверждено</span></div>
-            <div class="summary-mismatch"><strong id="mismatch-count">0</strong><span>не совпало</span></div>
-            <div class="summary-manual"><strong id="manual-count">0</strong><span>найдено вручную</span></div><div class="summary-region"><strong id="region-count">0</strong><span>недоступно</span></div>
+            <div class="summary-mismatch"><strong id="rejected-count">0</strong><span>отклонено</span></div>
+            <div class="summary-manual"><strong id="ambiguous-count">0</strong><span>спорно</span></div><div class="summary-region"><strong id="no-match-count">0</strong><span>нет в Spotify</span></div>
           </div>
         </div>
         <div id="status-filters" class="status-filters"></div>

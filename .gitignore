@@ -6,6 +6,9 @@
 !/data/spotify-review-after-partner-extension.json
 /*decisions*.json
 /*extension*.json
+/confirmed-matches.jsonl
+/rejected-matches.jsonl
+/*-decisions*.jsonl
 /.env
 /.env.*
 *.token
@@ -24,3 +27,6 @@
 __pycache__/
 *.py[cod]
 .venv/
+
+# Private local audit export from the legacy checker
+/data/spotify-audit-spornye-enriched.jsonl
