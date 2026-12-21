@@ -1,6 +1,6 @@
 # Spotify Track Review v1.2
 
-[![Поддержать проект](https://img.shields.io/badge/Donate-Поддержать-ff5b5b)](https://web.tribute.tg/d/WxQ)
+[![Поддержать проект](https://img.shields.io/badge/Donate-Поддержать-ff5b5b)](https://web.tribute.tg/d/WxQ) [![Telegram](https://img.shields.io/badge/Telegram-@Kochan29k-26A5E4?logo=telegram&logoColor=white)](https://t.me/Kochan29k)
 
 Локальный чеккер для ручной проверки соответствий между аудиозаменами и треками Spotify. Работает прямо в браузере, без сборки и сервера, хранит прогресс в локальном хранилище браузера и не изменяет данные сторонних проектов.
 
@@ -133,3 +133,20 @@ powershell -NoProfile -ExecutionPolicy Bypass -File tools/spotify-api-checkup/ch
 `v1.2.0` — контракт обмена v1 с AntiCensor, решения по выбранному Spotify ID, JSONL-экспорт/импорт решений, диагностические карточки, плеер замен и обновлённая документация.
 
 Подробности изменений — в [`CHANGELOG.md`](CHANGELOG.md), рабочий контекст — в [`docs/track-review-context.md`](docs/track-review-context.md), план интеграции — в [`docs/integration-plan-v1.md`](docs/integration-plan-v1.md).
+
+## Авторство и связь
+
+Владелец и автор проекта — **Kochan29k** ([Telegram](https://t.me/Kochan29k)): идея, требования, приёмка, публикация.
+
+Связь: [@Kochan29k](https://t.me/Kochan29k), баги и предложения — в [issues](https://github.com/Kochan29k/spotify-track-review/issues). Обсуждение AntiCensor — в [его репозитории](https://github.com/Kochan29k/spotify-anticensor-addons/issues).
+
+## Поддержать проект
+
+С вашей поддержкой у меня больше времени на новые идеи и улучшения: **[Поддержать](https://web.tribute.tg/d/WxQ)**.
+
+## Благодарности
+
+- [AntiCensor Add-ons](https://github.com/Kochan29k/spotify-anticensor-addons) — контракт обмена, очередь кандидатов и приём решений;
+- [fcensor-data](https://github.com/fcensor-data) и [Hazzz895](https://github.com/Hazzz895) — публичные базы аудиозамен, которые использует плеер и чеккер;
+- [EeveeAntiCensor](https://github.com/Roylax1337/EeveeAntiCensor) — отдельная iOS-реализация, использующая общий каталог замен;
+- разработка, проверки и тексты — при участии OpenCode.
