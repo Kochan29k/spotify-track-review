@@ -1,3 +1,5 @@
+![Spotify Track Review — проверка совпадений треков](docs/review-vinyl.png)
+
 # Spotify Track Review v1.2.1
 
 [Инструкция](docs/guide.md) · [Дорожная карта](ROADMAP.md) · [Разработка](docs/maintainer.md) · [Выпуск](docs/release-plan.md)
