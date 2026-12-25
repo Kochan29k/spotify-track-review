@@ -3,44 +3,106 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Spotify Track Review v1.2</title>
+  <title>Spotify Track Review v1.2.1</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="topbar">
     <div>
       <p class="eyebrow">Локальная проверка</p>
-      <h1>Spotify Track Review <span class="version-label">v1.2</span></h1>
+      <h1>Spotify Track Review <span class="version-label">v1.2.1</span></h1>
     </div>
     <div class="top-actions">
       <label class="button button-primary file-button">
-        Импорт JSON
-        <input id="import-file" type="file" accept=".json,.jsonl,application/json,text/plain">
+        Загрузить файлы
+        <input id="import-file" multiple type="file" accept=".json,.jsonl,application/json,text/plain">
       </label>
-      <label class="button file-button">
-        Импорт решений JSONL
-        <input id="import-decisions-file" type="file" accept=".jsonl,.json,application/json,text/plain">
-      </label>
-      <button id="export-button" class="button" type="button" disabled>Экспорт решений</button>
-      <button id="contract-export-button" class="button" type="button" disabled>Экспорт решений JSONL</button>
-      <button id="partner-export-button" class="button" type="button" disabled>Экспорт для базы</button>
-      <button id="clear-button" class="button button-quiet" type="button" disabled>Очистить прогресс</button>
+      <button id="contract-export-button" class="button" type="button" disabled>Сохранить решения</button>
+      <details class="review-more"><summary class="button">Ещё</summary><div class="panel">
+        <button id="export-button" class="button" type="button" disabled>Полная копия JSON</button>
+        <button id="partner-export-button" class="button" type="button" disabled>Прежний экспорт для базы</button>
+        <button id="clear-button" class="button button-quiet" type="button" disabled>Очистить прогресс</button>
+      </div></details>
     </div>
   </header>
 
   <main class="app-shell">
+    <section id="author" class="panel author-panel" hidden>
+      <strong>AntiCensor</strong>
+      <form id="author-login">
+        <input id="author-pin" aria-label="PIN Track Review" placeholder="PIN Track Review · 4 цифры" type="password" inputmode="numeric" autocomplete="off" minlength="4" maxlength="4" pattern="[0-9]{4}" required>
+        <button class="button" type="submit">Подключить</button>
+      </form>
+      <button class="button button-primary" id="author-add" hidden disabled>Добавить в AntiCensor</button>
+      <span id="author-summary" class="hint"></span>
+      <button class="button" id="author-sync" hidden>Обновить каталог</button>
+      <button class="button" id="author-open" hidden>Открыть очередь базы</button>
+      <span id="author-peer" class="hint"></span>
+      <button class="button" id="author-off" hidden>Отключить</button>
+      <div role="status" id="author-status">Получить PIN можно через AntiCensor-Review.cmd в папке AntiCensor.</div>
+    </section>
+    <nav id="app-tabs" class="app-tabs" aria-label="Разделы проверки">
+      <button class="app-tab active" type="button" data-app-tab="review">Проверка</button>
+      <button class="app-tab" type="button" data-app-tab="collection">Каталог и кандидаты</button>
+      <button class="app-tab" type="button" data-app-tab="player">Плеер замены</button>
+      <button class="app-tab" type="button" data-app-tab="spotify">Поиск в Spotify</button>
+    </nav>
+    <nav id="auto-filters" hidden aria-label="Категории каталога"></nav>
     <section id="empty-state" class="empty-state panel">
       <div class="empty-icon">♫</div>
       <h2>Загрузите результаты аудита</h2>
       <p>Выберите JSON или JSONL с неоднозначными треками. Данные останутся в этом браузере.</p>
-      <label class="button button-primary file-button">Выбрать файл<input id="empty-import-file" type="file" accept=".json,.jsonl,application/json,text/plain"></label>
+      <p>Выберите один файл предложений AntiCensor, очередь или решения. Для Scanner выделите вместе matches.json и catalog.json одного запуска.</p>
+      <label class="button button-primary file-button">Загрузить файлы<input id="empty-import-file" multiple type="file" accept=".json,.jsonl,application/json,text/plain"></label>
       <p class="hint">Ожидаются поля трека, кандидатов и URL аудио. Названия полей определяются автоматически.</p>
     </section>
 
-    <nav id="app-tabs" class="app-tabs hidden" aria-label="Разделы чеккера">
-      <button class="app-tab active" type="button" data-app-tab="review">Проверка</button>
-      <button class="app-tab" type="button" data-app-tab="player">Плеер замены</button>
-    </nav>
+    <section id="collection-panel" class="hidden" aria-label="Каталог и кандидаты">
+      <div class="panel library">
+        <p class="eyebrow">AntiCensor · локальная база</p>
+        <h2>Каталог и кандидаты</h2>
+        <p id="pool-stats" class="pool-stats"></p>
+        <div class="pool-actions">
+          <label class="button file-button">Загрузить каталог<input type="file" multiple id="pool-files" accept=".json"></label>
+          <button id="pool-merge" class="button button-primary">Добавить открытую очередь</button>
+          <button id="pool-open" class="button">Проверить накопленные</button>
+          <button id="pool-save" class="button">Скачать подборку</button>
+        </div>
+        <p class="hint">Выберите вместе merged.json и spotify-matches.json из папки data AntiCensor. Загрузите отчёт Scanner, checker или предложения через «Загрузить файлы», затем добавьте очередь сюда.</p>
+        <p role="status" id="pool-message"></p>
+      </div>
+      <div class="pool-columns">
+        <div class="panel library">
+          <p class="eyebrow">F_ckCensor</p>
+          <h2>Поиск замены</h2>
+          <input id="pool-query" type="search" placeholder="Название, исполнитель или ID" aria-label="Искать в каталоге">
+          <div class="pool-actions"><label><input type="checkbox" id="pool-gaps"> Только без кандидатов</label>
+            <a id="pool-yandex" target="_blank" rel="noopener noreferrer" hidden>Искать в Яндекс Музыке ↗</a></div>
+          <div id="pool-results"></div>
+        </div>
+        <div class="panel library">
+          <p class="eyebrow">Spotify Web API</p>
+          <h2>Поиск недостающих</h2>
+          <p class="hint">Только по запросу. Настройте доступ во вкладке «Поиск в Spotify». Запрос содержит название и исполнителя. Успешные шаги сохраняются в этом браузере.</p>
+          <div class="pool-actions">
+            <label>Максимум запросов <input id="pool-limit" type="number" min="1" max="100" value="5"></label>
+            <button id="pool-start" class="button">Найти в Spotify</button>
+            <button id="pool-stop" class="button" disabled>Остановить</button>
+            <button id="pool-retry" class="button">Сбросить пропуски</button>
+          </div>
+          <hr>
+          <p class="eyebrow">Рабочие правила</p>
+          <h2>Подготовка изменений</h2>
+          <p class="hint">Проверьте решения открытой очереди или выберите экспорт решений JSONL. Сводка покажет повторы и конфликты. Файл базы не изменяется.</p>
+          <div class="pool-actions">
+            <button id="pool-preview" class="button">Сверить решения</button>
+            <label class="button file-button">Проверить JSONL<input id="pool-review" type="file" accept=".jsonl"></label>
+            <button id="pool-draft" class="button button-primary" disabled>Скачать черновик</button>
+          </div>
+          <div id="pool-plan"></div>
+        </div>
+      </div>
+    </section>
 
     <section id="player-panel" class="player-panel panel hidden">
       <p class="eyebrow">Прослушивание из базы</p>
@@ -53,6 +115,52 @@
       </form>
       <div id="replacement-result" class="replacement-result" aria-live="polite">
         <p class="no-data">Введите ID трека. Индекс общей базы загрузится при первом поиске.</p>
+      </div>
+    </section>
+
+    <section id="spotify-panel" class="api-panel panel hidden">
+      <p class="eyebrow">Spotify Web API</p>
+      <h2>Поиск трека в Spotify</h2>
+      <p class="field-hint api-hint">Ссылка, Spotify ID или название. Карточка загружается и для трека, недоступного в выбранном регионе. Поле «Регионы» задаёт область проверки: все 185 регионов каталога (около 45 с и 185 запросов к API) или быстрые 55.</p>
+
+      <form id="spotify-api-form" class="api-form" autocomplete="off">
+        <div class="api-grid">
+          <label class="api-field" for="spotify-client-id">
+            <span>Client ID</span>
+            <input id="spotify-client-id" class="spotify-input" type="text" spellcheck="false" placeholder="Client ID приложения">
+          </label>
+          <label class="api-field" for="spotify-client-secret">
+            <span>Client Secret</span>
+            <input id="spotify-client-secret" class="spotify-input" type="password" spellcheck="false" placeholder="Client Secret приложения">
+          </label>
+          <label class="api-field api-field-market" for="spotify-market">
+            <span>Рынок</span>
+            <input id="spotify-market" class="spotify-input" type="text" maxlength="2" spellcheck="false" placeholder="US">
+          </label>
+          <label class="api-field api-field-scope" for="spotify-scope">
+            <span>Регионы</span>
+            <select id="spotify-scope" class="spotify-input">
+              <option value="all">Все 185</option>
+              <option value="core">Основные 55</option>
+            </select>
+          </label>
+        </div>
+        <div class="api-row">
+          <label class="api-remember" for="spotify-remember"><input id="spotify-remember" type="checkbox"> Запомнить данные API</label>
+          <button class="button button-primary" type="submit">Сохранить</button>
+          <button id="spotify-forget" class="button button-quiet" type="button">Забыть</button>
+        </div>
+        <p id="spotify-api-status" class="field-hint api-status" aria-live="polite">Данные API хранятся до закрытия вкладки. Отметьте «Запомнить», чтобы сохранить их в этом браузере.</p>
+      </form>
+
+      <form id="spotify-search" class="api-search" autocomplete="off">
+        <label class="sr-only" for="spotify-query">Ссылка, Spotify ID или название трека</label>
+        <input id="spotify-query" class="spotify-input" type="search" placeholder="https://open.spotify.com/track/…, Spotify ID или название" spellcheck="false">
+        <button class="button button-primary" type="submit">Найти</button>
+      </form>
+
+      <div id="spotify-result" class="spotify-result" aria-live="polite">
+        <p class="no-data">Сохраните Client ID и Client Secret приложения Spotify, затем найдите трек по ссылке, ID или названию.</p>
       </div>
     </section>
 
@@ -76,6 +184,7 @@
         </div>
         <div id="status-filters" class="status-filters"></div>
         <div class="queue-search-wrap"><label class="queue-search-label" for="queue-search">Поиск по очереди</label><input id="queue-search" class="queue-search" type="search" placeholder="Название, исполнитель или ID"></div>
+        <div id="auto-pages" hidden><button class="button" id="page-prev" type="button">←</button><span id="page-count"></span><button class="button" id="page-next" type="button">→</button></div>
         <div id="track-list" class="track-list"></div>
       </aside>
 
@@ -86,6 +195,12 @@
   </main>
 
   <div id="toast" class="toast" role="status"></div>
+  <script src="scanner-names.js"></script>
+  <script src="scanner-engine.js"></script>
+  <script src="scanner-bridge.js"></script>
+  <script src="collection.js"></script>
+  <script src="collection-ui.js"></script>
+  <script src="author.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

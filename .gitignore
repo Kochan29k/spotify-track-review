@@ -30,3 +30,9 @@ __pycache__/
 
 # Private local audit export from the legacy checker
 /data/spotify-audit-spornye-enriched.jsonl
+/opencode.json
+/screenshots/review-real-*
+/screenshots/review-manual-match.jpeg
+*.sqlite*
+/docs/publication/
+/docs/work-plan.md

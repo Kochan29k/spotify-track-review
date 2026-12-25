@@ -29,6 +29,7 @@
     const  state  =  {  tracks:  [],  decisions:  {},  selectedId:  null,  lastSelectedId:  null,  filter:  'all',  search:  ''  };
     const  selection  =  {};  // выбранный Spotify ID по карточке (только в памяти)
     let activeTab = 'review';
+    let collection;
     let databaseIndexPromise = null;
     const  $  =  (selector)  =>  document.querySelector(selector);
 
@@ -96,7 +97,7 @@
         const spotifyTrackId = first(candidate.spotify_id);
         const automated = typeof candidate.automated_score === 'number' ? candidate.automated_score : null;
         return {
-            title: first(candidate.title, 'Без названия'),
+            title: first(candidate.title, spotifyTrackId ? 'Spotify · '+spotifyTrackId : 'Без названия'),
             artist: artists.join(', '),
             artistList: artists,
             album: first(candidate.album),
@@ -166,6 +167,7 @@
     function  save()  {
         try  {
             localStorage.setItem(STORAGE_KEY,  JSON.stringify({  decisions:  state.decisions,  lastSelectedId:  state.selectedId  ||  state.lastSelectedId  }));
+            collection?.invalidate();
             return  true;
         }  catch  {
             showToast('Не удалось сохранить прогресс. Экспортируйте решения вручную.');
@@ -261,8 +263,9 @@
             const sourceId = track.sourceId || track.id;
             confirmedSpotifyIds(decision(track.id)).forEach((id) => register(id, sourceId));
         });
+        const activeIds=new Set(state.tracks.map(t=>t.id));
         Object.entries(state.decisions).forEach(([cardId, saved]) => {
-            if (!saved || state.tracks.some((track) => track.id === cardId)) return;
+            if (!saved || activeIds.has(cardId)) return;
             confirmedSpotifyIds(saved).forEach((id) => register(id, saved.source_id || ''));
         });
         return conflicts;
@@ -270,6 +273,9 @@
     let confirmedConflicts = [];
     function cardStatus(track) {
         const saved = decision(track.id);
+        if (automatic&&track.raw?.categories?.includes('verified')&&!track.raw.categories.includes('extra'))return 'confirmed';
+        if(automatic&&track.raw.categories.some(k=>k==='ready'||k==='extra')&&
+            track.raw.candidates.some(c=>c.rank<2&&!saved.candidate_decisions?.[c.spotify_id]))return 'unchecked';
         if (confirmedSpotifyIds(saved).length) return 'confirmed';
         if (sourceDecision(saved)) return 'no_spotify_match';
         const values = Object.values(saved.candidate_decisions || {}).map((value) => value && value.status);
@@ -645,7 +651,81 @@
         const tail = issues.length > 2 ? ` • ещё ${issues.length - 2} — см. консоль` : '';
         showToast(`Импорт остановлен. ${summary}. ${preview}${tail}`, 9000);
     }
+    // Keep every card in the export scope. Categories only filter the visible list.
+    let automatic=false, section='ready', page=0;
+    const sections={ready:'На проверку',strong:'Высокая точность',approximate:'Примерные',desktop:'Поиск Desktop',new:'Новые',extra:'Другие издания',
+        conflict:'Конфликты',missing:'Без кандидатов',changed:'Изменились',pending:'К добавлению',
+        verified:'В базе',reviewed:'Решения',all:'Весь каталог'};
+    const fromDesktop=t=>t.candidates.some(c=>hasSignal(c.matchSignals,'desktop'));
+    function inSection(t) {
+        if(automatic&&section==='desktop')return fromDesktop(t);
+        return !automatic || section==='all' || t.raw.categories.includes(section);
+    }
+    function pickSection(key) {
+        section=key;page=0;
+        state.filter='all';state.search='';$('#queue-search').value='';
+        const first=state.tracks.find(inSection);
+        if(first)state.selectedId=state.lastSelectedId=first.id;
+        for(const b of document.querySelectorAll('[data-section]')) b.setAttribute('aria-pressed',String(b.dataset.section===key));
+        save();progress(currentTrack());render();
+    }
+    function showAutomatic(feed,force=false) {
+        if(!automatic && state.tracks.length && !force)return false;
+        const before=automatic && currentTrack();
+        const rows=feed.rows;
+        const byCard=new Map(rows.map(r=>[r.queue_id,r]));
+        for(const row of rows) {
+            const saved=decision(row.queue_id);
+            if(row.saved){
+                state.decisions[row.queue_id]={...saved,...row.saved,source_decision:row.saved.source_decision,
+                    candidate_decisions:{...saved.candidate_decisions,...row.saved.candidate_decisions}};
+            }
+        }
+        state.tracks=rows.map(normalizeContractTrack);
+        if(!automatic){
+            if(activeTab!=='review')$('[data-app-tab="review"]').click();
+            state.search='';state.filter='all';$('#queue-search').value='';
+            section=feed.counts.ready?'ready':'all';
+            const last=byCard.get(feed.cursor)||byCard.get(state.lastSelectedId);
+            if(last&&!last.categories.includes(section))section=last.categories[0]||'all';
+            state.selectedId=last?.queue_id;
+        }
+        automatic=true;
+        if(!byCard.has(state.selectedId))state.selectedId=(state.tracks.find(inSection)||state.tracks[0])?.id;
+        state.lastSelectedId=state.selectedId;
+        const bar=$('#auto-filters');bar.hidden=activeTab!=='review';bar.replaceChildren();
+        for(const [key,title] of Object.entries(sections)){
+            const count=key==='all'?rows.length:key==='desktop'?state.tracks.filter(fromDesktop).length:feed.counts[key]||0;
+            const button=document.createElement('button');button.type='button';button.className='filter';
+            button.dataset.section=key;button.textContent=title+' · '+count;
+            button.setAttribute('aria-pressed',String(section===key));button.disabled=!count&&section!==key;
+            button.onclick=()=>pickSection(key);bar.append(button);
+        }
+        for(const key of ['export-button','contract-export-button','partner-export-button'])$('#'+key).disabled=false;
+        $('#clear-button').disabled=true;
+        const visible=state.tracks.filter(inSection);
+        const position=visible.findIndex(t=>t.id===state.selectedId);
+        if(!before&&position>=0)page=Math.floor(position/80);
+        if(before&&before.id===state.selectedId&&JSON.stringify(before.raw)===JSON.stringify(currentTrack().raw)){
+            renderList();renderFilters();
+        }else render();
+        return true;
+    }
+    function manualMode(){
+        automatic=false;section='all';page=0;collection?.manual?.();
+        $('#auto-filters').hidden=true;
+    }
+    function progress(track,id='',entry,clear){
+        if(!automatic||!track)return;
+        const c=id&&effectiveCandidates(track).find(c=>candidateId(c)===id&&!c.synthetic);
+        collection.progress({card:track.id,source_id:track.sourceId,id,decision:entry,clear,
+            candidate:c?{spotify_id:id,title:c.title,artists:c.artistList,album:c.album,duration_ms:c.duration_ms,
+                availability:c.availability,match_signals:c.matchSignals}:undefined});
+    }
     function activateQueue() {
+        manualMode();
+        if (activeTab !== 'review') $('[data-app-tab="review"]').click();
+        collection.invalidate();
         state.filter = 'all';
         render();
         $('#export-button').disabled = false;
@@ -681,6 +761,9 @@
         $('#app-tabs').classList.remove('hidden');
         $('#review-layout').classList.toggle('hidden', !hasTracks || activeTab !== 'review');
         $('#player-panel').classList.toggle('hidden', activeTab !== 'player');
+        $('#spotify-panel').classList.toggle('hidden', activeTab !== 'spotify');
+        $('#collection-panel').classList.toggle('hidden', activeTab !== 'collection');
+        if(activeTab==='collection') collection.update();
         if  (!hasTracks)  return;
         const counts = { confirmed: 0, rejected: 0, ambiguous: 0, no_spotify_match: 0 };
         let done = 0;
@@ -711,26 +794,37 @@
         }
     }
     function  renderFilters()  {
+        const scope=state.tracks.filter(inSection);
         $('#status-filters').innerHTML  =  statuses.map(([key,  label])  =>  {
-            const  count  =  key  ===  'all'  ?  state.tracks.length  :  state.tracks.filter((track)  =>  cardStatus(track)  ===  key).length;
+            const  count  =  key  ===  'all'  ?  scope.length  :  scope.filter((track)  =>  cardStatus(track)  ===  key).length;
             return  `<button  class="filter  ${state.filter  ===  key  ?  'active'  :  ''}"  data-filter="${key}"  type="button">${label}  ${count}</button>`;
         }).join('');
-        document.querySelectorAll('[data-filter]').forEach((button)  =>  button.addEventListener('click',  ()  =>  {  state.filter  =  button.dataset.filter;  render();  }));
+        document.querySelectorAll('[data-filter]').forEach((button)  =>  button.addEventListener('click',  ()  =>  {  page=0; state.filter  =  button.dataset.filter;  render();  }));
     }
     function  renderList()  {
         const query = state.search.trim().toLocaleLowerCase();
-        const tracks = state.tracks.filter((track) => {
+        const filtered = state.tracks.filter((track) => {
+            if(!inSection(track))return false;
             const status = cardStatus(track);
             const matchesStatus = state.filter === 'all' || status === state.filter;
-            const candidateText = track.candidates.map((candidate) => [candidate.title, candidate.artist, candidate.album, candidate.isrc, candidate.availability].join(' '));
+            const candidateText = track.candidates.map((candidate) => [candidate.spotify_id, candidate.title, candidate.artist, candidate.album, candidate.isrc, candidate.availability].join(' '));
             const searchable = [track.id, track.queueId, track.sourceId, track.title, track.artist, track.album, ...track.sourceArtists, ...candidateText].join(' ').toLocaleLowerCase();
             return matchesStatus && (!query || searchable.includes(query));
         });
+        const max=Math.max(0,Math.ceil(filtered.length/80)-1);
+        page=Math.min(page,max);
+        const tracks=filtered.slice(page*80,(page+1)*80);
+        const nav=$('#auto-pages');
+        nav.hidden=max===0;
+        $('#page-count').textContent=(page+1)+' / '+(max+1);
+        $('#page-prev').disabled=page===0;$('#page-next').disabled=page===max;
+        $('#page-prev').onclick=()=>{page--;renderList();$('#track-list').scrollTop=0;};
+        $('#page-next').onclick=()=>{page++;renderList();$('#track-list').scrollTop=0;};
         $('#track-list').innerHTML  =  tracks.length  ?  tracks.map((track)  =>  {
             const  status  =  cardStatus(track);
             return  `<button  class="track-item  ${track.id  ===  state.selectedId  ?  'selected'  :  ''}"  data-track="${escapeHtml(track.id)}"  type="button"><div  class="track-item-title"><span  class="status-dot  ${status}"></span>${escapeHtml(track.title)}</div><div  class="track-item-meta">${escapeHtml(track.artist  ||  'Исполнитель  не  указан')}  ·  ${statusNames[status]  ||  'Не  проверено'}</div></button>`;
         }).join('')  :  '<div  class="no-data">В  этом  фильтре  пока  нет  треков.</div>';
-        document.querySelectorAll('[data-track]').forEach((button)  =>  button.addEventListener('click',  ()  =>  {  state.selectedId  =  button.dataset.track;  state.lastSelectedId  =  state.selectedId;  save();  render();  }));
+        document.querySelectorAll('[data-track]').forEach((button)  =>  button.addEventListener('click',  ()  =>  {  state.selectedId  =  button.dataset.track;  state.lastSelectedId  =  state.selectedId;  save(); progress(currentTrack()); render();  }));
     }
     function candidateRowMarkup(track, candidate, saved, selectedId) {
         const id = candidateId(candidate);
@@ -742,7 +836,14 @@
             ? `<span class="candidate-status status-${decisionValue.status}">${decisionLabels[decisionValue.status]}</span>` : '';
         const staleChip = decisionValue && isDecisionStale(decisionValue, track)
             ? '<span class="candidate-status status-stale" title="Замена изменилась после проверки">URL замены изменился</span>' : '';
+        const labels = [['approximate','Примерно · проверьте на слух'],['desktop','Поиск Spotify Desktop'],['offline','Локальный подбор'],['client_match','Замена из Spotify'],
+                ['artist_duration','Исполнитель и время, название отличается'],['title_duration','Название и время, проверьте исполнителя'],
+                ['wide_duration','Разница 4–6 сек.'],['partial_title','Часть названия'],['multiple_sources','Несколько возможных замен'],['version','Другая версия'],['duration','Проверьте длительность']];
         const diagnosticChips = [
+            ...labels.filter(([flag])=>hasSignal(candidate.matchSignals,flag))
+                .map(([,label])=>'<span class="candidate-status status-fallback">'+label+'</span>'),
+            hasSignal(candidate.matchSignals, 'local_confirmed') ? '<span class="candidate-status status-diagnostic">Предложено пользователем</span>' : '',
+            hasSignal(candidate.matchSignals, 'scanner') ? '<span class="candidate-status status-diagnostic">Scanner</span>' : '',
             hasSignal(candidate.matchSignals, 'diagnostics') ? '<span class="candidate-status status-diagnostic" title="Карточка диагностики AntiCensor">Диагностика</span>' : '',
             hasSignal(candidate.matchSignals, 'diagnostics_fallback') ? '<span class="candidate-status status-fallback" title="Кандидат найден через fallback на ожидаемую замену">Fallback</span>' : '',
             hasSignal(candidate.matchSignals, 'recheck_required') ? '<span class="candidate-status status-recheck" title="Карточка требует повторной проверки">Перепроверить</span>' : ''
@@ -757,12 +858,13 @@
             duration,
             candidate.isrc ? `ISRC: ${candidate.isrc}` : '',
             availabilityLabel(candidate.availability),
-            ...signalParts(candidate.matchSignals, ['artist', ...DIAGNOSTIC_SIGNALS]).slice(0, 4)
+            ...signalParts(candidate.matchSignals, ['artist', 'local_confirmed', 'scanner', ...DIAGNOSTIC_SIGNALS, ...labels.map(([flag]) => flag)]).slice(0, 4)
         ].filter(Boolean);
         const scoreMarkup = candidate.scoreText ? `<span class="candidate-score" title="Автоматическая оценка — подсказка, не подтверждение">${escapeHtml(candidate.scoreText)}</span>` : '';
         const selected = !!id && id === selectedId;
         const manualNote = candidate.synthetic ? ' · из импортированного решения' : (candidate.manual ? ' · добавлен вручную' : '');
-        return `<label class="candidate ${selected ? 'selected' : ''}"><input type="radio" name="candidate" value="${escapeHtml(id)}" ${selected ? 'checked' : ''} ${id ? '' : 'disabled'}><span class="candidate-main"><span class="candidate-title">${escapeHtml(candidate.title)}</span><span class="candidate-meta">${escapeHtml([candidate.artist, candidate.album, ...signals].filter(Boolean).join('  ·  ') || 'Данные исполнителя не указаны')}${manualNote}</span></span>${diagnosticChips}${decisionChip}${staleChip}${scoreMarkup}<span class="candidate-actions">${candidateUrl ? `<a class="candidate-link" href="${escapeHtml(candidateUrl)}" target="_blank" rel="noopener noreferrer">Веб</a>` : ''}${id ? `<a class="candidate-play" href="spotify:track:${escapeHtml(id)}" title="Открыть в приложении Spotify">▶ В приложении</a>` : ''}</span></label>`;
+        const tags = decisionChip + staleChip + diagnosticChips;
+        return `<label class="candidate ${selected ? 'selected' : ''}"><input type="radio" name="candidate" value="${escapeHtml(id)}" ${selected ? 'checked' : ''} ${id ? '' : 'disabled'}><span class="candidate-main"><span class="candidate-title">${escapeHtml(candidate.title)}</span><span class="candidate-meta">${escapeHtml([candidate.artist, candidate.album, ...signals].filter(Boolean).join('  ·  ') || 'Данные исполнителя не указаны')}${manualNote}</span></span><span class="candidate-actions">${scoreMarkup}${candidateUrl ? `<a class="candidate-link" href="${escapeHtml(candidateUrl)}" target="_blank" rel="noopener noreferrer">Веб</a>` : ''}${id ? `<a class="candidate-play" href="spotify:track:${escapeHtml(id)}" title="Открыть в приложении Spotify">▶ В приложении</a>` : ''}</span>${tags ? `<span class="candidate-tags">${tags}</span>` : ''}</label>`;
     }
     function decisionMarkup(track, saved, selected) {
         const selectedId = selected ? candidateId(selected) : '';
@@ -798,9 +900,13 @@
         if (selectedId) selection[track.id] = selectedId;
         const candidateMarkup = candidates.length
             ? candidates.map((candidate) => candidateRowMarkup(track, candidate, saved, selectedId)).join('')
-            : '<div class="no-data">Кандидаты не найдены в импортированных данных.</div>';
+            : automatic
+                ? '<div class="no-data">В локальных данных пока нет подходящего ID. При подключённом Spotify откройте поиск и включите нужный трек. Если AntiCensor найдёт замену, кандидат появится здесь. '+
+                  '<a class="button" href="spotify:search:'+encodeURIComponent(track.title+' '+track.artist)+'">Поиск в приложении</a> '+
+                  '<a class="button" target="_blank" rel="noreferrer" href="https://open.spotify.com/search/'+encodeURIComponent(track.title)+'">В веб-плеере по названию</a></div>'
+                : '<div class="no-data">Кандидаты не найдены в импортированных данных.</div>';
         const sourceDuration = formatDuration(track.durationMs);
-        $('#review-content').innerHTML = `<div class="review-header"><div><p class="eyebrow">Проверка соответствия</p><h2>${escapeHtml(track.title)}</h2>${trackIdsMarkup(track)}</div><span class="review-index">${state.tracks.indexOf(track) + 1} / ${state.tracks.length}</span></div>${diagnosticsBannerMarkup(candidates)}${previousDecisionMarkup(track)}<div class="source-grid"><div class="source-card"><div class="card-label">Исходный трек</div><div class="track-title">${escapeHtml(track.title)}</div><div class="track-artist">${escapeHtml(track.artist || 'Исполнитель не указан')}</div>${track.album ? `<div class="track-album">${escapeHtml(track.album)}</div>` : ''}${sourceDuration ? `<div class="track-meta">Длительность источника: ${sourceDuration}</div>` : ''}<div class="source-actions">${link(track.sourceUrl, 'Открыть исходную ссылку')}<a class="button search-button" href="${escapeHtml(googleSpotifySearch(track))}" target="_blank" rel="noreferrer">Искать в Google: Spotify</a></div></div><div class="source-card"><div class="card-label">Ссылка замены / аудио</div><div class="track-title">Прослушивание</div>${track.audioUrl ? `<audio controls preload="metadata" src="${escapeHtml(track.audioUrl)}"></audio>${link(track.audioUrl, 'Открыть URL')}` : '<p class="track-album">URL аудио не указан</p>'}</div></div><div class="section-heading"><h3>Spotify-кандидаты</h3><span>Выберите кандидата, затем решение</span></div><div class="candidates">${candidateMarkup}</div><div class="manual-match"><div class="section-heading"><h3>Добавить Spotify-трек вручную</h3><span>Если нужного кандидата нет в списке</span></div><div class="manual-row"><input id="spotify-id" class="spotify-input" type="text" value="" placeholder="Spotify URI или ссылка"><button id="open-manual" class="button" type="button">Открыть в Spotify</button><button id="add-manual" class="button" type="button">Добавить в кандидаты</button></div><p class="field-hint">Добавленный трек появится в списке кандидатов; решение по нему принимается теми же кнопками.</p></div>${decisionMarkup(track, saved, selected)}`;
+        $('#review-content').innerHTML = `<div class="review-header"><div><p class="eyebrow">Проверка соответствия</p><h2>${escapeHtml(track.title)}</h2>${trackIdsMarkup(track)}</div><span class="review-index">${state.tracks.indexOf(track) + 1} / ${state.tracks.length}</span></div>${diagnosticsBannerMarkup(candidates)}${previousDecisionMarkup(track)}<div class="source-grid"><div class="source-card"><div class="card-label">Исходный трек</div><div class="track-title">${escapeHtml(track.title)}</div><div class="track-artist">${escapeHtml(track.artist || 'Исполнитель не указан')}</div>${track.album ? `<div class="track-album">${escapeHtml(track.album)}</div>` : ''}${sourceDuration ? `<div class="track-meta">Длительность источника: ${sourceDuration}</div>` : ''}<div class="source-actions">${link(track.sourceUrl, 'Открыть исходную ссылку')}<a class="button search-button" href="${escapeHtml(googleSpotifySearch(track))}" target="_blank" rel="noreferrer">Google</a><a class="button search-button" href="spotify:search:${encodeURIComponent(track.title+' '+track.artist)}">Искать в Spotify</a></div></div><div class="source-card"><div class="card-label">Ссылка замены / аудио</div><div class="track-title">Прослушивание</div>${track.audioUrl ? `<audio controls preload="metadata" src="${escapeHtml(track.audioUrl)}"></audio>${link(track.audioUrl, 'Открыть URL')}` : '<p class="track-album">URL аудио не указан</p>'}</div></div><div class="section-heading"><h3>Spotify-кандидаты</h3><span>Выберите кандидата, затем решение</span></div><div class="candidates">${candidateMarkup}</div><div class="manual-match"><div class="section-heading"><h3>Добавить Spotify-трек вручную</h3><span>Если нужного кандидата нет в списке</span></div><div class="manual-row"><input id="spotify-id" class="spotify-input" type="text" value="" placeholder="Spotify URI или ссылка"><button id="open-manual" class="button" type="button">Открыть в Spotify</button><button id="add-manual" class="button" type="button">Добавить в кандидаты</button></div><p class="field-hint">Добавленный трек появится в списке кандидатов; решение по нему принимается теми же кнопками.</p></div>${decisionMarkup(track, saved, selected)}`;
         document.querySelectorAll('input[name="candidate"]').forEach((input) => input.addEventListener('change', () => {
             selection[track.id] = input.value;
             renderReview();
@@ -842,7 +948,7 @@
             ...saved,
             candidate_decisions: { ...decisions, [spotifyTrackId]: entry }
         };
-        if (save()) { render(); showToast(`Сохранено для ${spotifyTrackId}: ${statusNames[status] || status}`); }
+        if (save()) { progress(track,spotifyTrackId,entry); render(); showToast(`Сохранено для ${spotifyTrackId}: ${statusNames[status] || status}`); }
     }
     function setSourceDecision() {
         const track = currentTrack();
@@ -862,15 +968,16 @@
                 replacement_url: trackReplacementUrl(track)
             }
         };
-        if (save()) { render(); showToast('Сохранено: нет трека в Spotify'); }
+        if (save()) { progress(track,'',decision(track.id).source_decision); render(); showToast('Сохранено: нет трека в Spotify'); }
     }
     function clearSourceDecision() {
         const track = currentTrack();
         if (!track || !sourceDecision(decision(track.id))) return;
         const saved = { ...decision(track.id) };
+        const removed=saved.source_decision.decision_id;
         delete saved.source_decision;
         state.decisions[track.id] = saved;
-        if (save()) { render(); showToast('Решение уровня источника снято'); }
+        if (save()) { progress(track,'',null,removed); render(); showToast('Решение уровня источника снято'); }
     }
     function addManualCandidate() {
         const track = currentTrack();
@@ -907,12 +1014,13 @@
     }
     function skipToNextUnchecked() {
         const currentId = state.selectedId;
-        const unchecked = state.tracks.filter((track) => track.id !== currentId && cardStatus(track) === 'unchecked');
+        const unchecked = state.tracks.filter((track) => track.id !== currentId && inSection(track) && cardStatus(track) === 'unchecked');
         if (!unchecked.length) { showToast('Других непроверенных карточек не осталось'); return; }
         const currentIndex = state.tracks.findIndex((track) => track.id === currentId);
         const next = unchecked.find((track) => state.tracks.indexOf(track) > currentIndex) || unchecked[0];
         state.selectedId = next.id;
         state.lastSelectedId = next.id;
+        page=Math.floor(state.tracks.filter(inSection).indexOf(next)/80);progress(next);
         if (save()) { render(); showToast('Пропущено без решения: открыта следующая непроверенная карточка'); }
     }
     function  showToast(message,  duration  =  2200)  {  const  toast  =  $('#toast');  toast.textContent  =  message;  toast.classList.add('show');  clearTimeout(showToast.timer);  showToast.timer  =  setTimeout(()  =>  toast.classList.remove('show'),  duration);  }
@@ -1070,13 +1178,52 @@
         };
         reader.readAsText(file);
     }
+    function reviewProposals(result) {
+        const {records,skipped}=result;
+        const count=records.reduce((sum,row)=>sum+row.value.candidates.length,0);
+        if (!window.confirm('Открыть для проверки? Карточек — '+records.length+', пар — '+count+', пропусков — '+skipped+'. Текущая очередь сменится. Решения сохранятся.')) return;
+        importContractFile(CONTRACT.queueSchema,records,[]);
+    }
+    async function importSelected(event) {
+        const files=Array.from(event.target.files);
+        event.target.value='';
+        if (!files.length) return;
+        try {
+            if (files.some(f=>f.size>32000000)) throw Error('Размер одного файла ограничен 32 МБ.');
+            if (files.length===1) {
+                if (/^(matches|catalog)\.json$/i.test(files[0].name)) throw Error('Выберите одновременно matches.json и catalog.json одного запуска Scanner.');
+                return importFile(files[0]);
+            }
+            if (files.length!==2) throw Error('Выберите один файл или два файла Scanner.');
+            const values=await Promise.all(['matches.json','catalog.json'].map(async name=>{
+                const file=files.find(f=>f.name===name);
+                if (!file) throw Error('Для Scanner нужны matches.json и catalog.json.');
+                return JSON.parse((await file.text()).replace(/^\uFEFF/,''));
+            }));
+            reviewProposals(ScannerBridge.convert(...values));
+        } catch(error) {showToast('Ошибка импорта: '+error.message,9000);}
+    }
     function importFile(file) {
         if (!file) return;
         const reader = new FileReader();
         reader.onload = () => {
             try {
-                const parsedFile = parseImportRecords(reader.result, file.name.toLowerCase().endsWith('.jsonl'));
+                const raw=reader.result.replace(/^\uFEFF/,'');
+                const jsonl=file.name.toLowerCase().endsWith('.jsonl');
+                if (!jsonl && raw.trimStart().startsWith('{')) {
+                    const value=JSON.parse(raw);
+                    if(value.format==='anticensor-local-decisions') return reviewProposals(ScannerBridge.fromBackup(value));
+                }
+                const parsedFile = parseImportRecords(raw, jsonl);
                 const detection = detectContractSchema(parsedFile.records, parsedFile.issues);
+                if (detection.schema===CONTRACT.decisionsSchema) return importDecisionsFile(file);
+                if (detection.schema===CONTRACT.queueSchema && parsedFile.records.some(r=>String(r.value?.queue_id).startsWith('submission-'))) {
+                    if (parsedFile.issues.length) return reportImportIssues(parsedFile.issues);
+                    if(parsedFile.records.some(({value:r})=>!ScannerBridge.validFile(r.source_id,r.replacement_url) ||
+                        !Array.isArray(r.candidates) || r.candidates.some(c=>c?.spotify_url!=='https://open.spotify.com/track/'+c?.spotify_id)))
+                        throw Error('Ссылки в предложениях не соответствуют ID треков.');
+                    return reviewProposals({records:parsedFile.records,skipped:0});
+                }
                 if (detection.schema) { importContractFile(detection.schema, parsedFile.records, parsedFile.issues); return; }
                 if (detection.blocked || parsedFile.issues.some((issue) => issue.severity === 'error')) { reportImportIssues(parsedFile.issues); return; }
                 importLegacyRecords(parsedFile.records.map((record) => record.value));
@@ -1270,9 +1417,769 @@
         });
         showToast(`Подготовлено записей для базы: ${bySource.size}; конфликтов: ${data.conflicting_spotify_ids.length}`);
     }
+
+    /* ---- Вкладка «Поиск в Spotify»: Web API по client credentials и текст из LRCLIB ---- */
+    const SPOTIFY = {
+        tokenUrl: 'https://accounts.spotify.com/api/token',
+        baseUrl: 'https://api.spotify.com/v1',
+        lyricsUrl: 'https://lrclib.net/api',
+        rememberKey: 'spotify-track-review:spotify-api:remembered',
+        sessionKey: 'spotify-track-review:spotify-api:session'
+    };
+    // Рынки Spotify (184 страны ISO 3166-1 + Россия вне рынков) и быстрый набор.
+    const MARKET_CATALOG_SOURCE = `
+AD:Андорра
+AE:ОАЭ
+AG:Антигуа и Барбуда
+AL:Албания
+AM:Армения
+AO:Ангола
+AR:Аргентина
+AT:Австрия
+AU:Австралия
+AZ:Азербайджан
+BA:Босния и Герцеговина
+BB:Барбадос
+BD:Бангладеш
+BE:Бельгия
+BF:Буркина-Фасо
+BG:Болгария
+BH:Бахрейн
+BI:Бурунди
+BJ:Бенин
+BN:Бруней
+BO:Боливия
+BR:Бразилия
+BS:Багамы
+BT:Бутан
+BW:Ботсвана
+BY:Беларусь
+BZ:Белиз
+CA:Канада
+CD:Конго (ДРК)
+CG:Конго
+CH:Швейцария
+CI:Кот-д’Ивуар
+CL:Чили
+CM:Камерун
+CO:Колумбия
+CR:Коста-Рика
+CV:Кабо-Верде
+CW:Кюрасао
+CY:Кипр
+CZ:Чехия
+DE:Германия
+DJ:Джибути
+DK:Дания
+DM:Доминика
+DO:Доминикана
+DZ:Алжир
+EC:Эквадор
+EE:Эстония
+EG:Египет
+ES:Испания
+ET:Эфиопия
+FI:Финляндия
+FJ:Фиджи
+FM:Микронезия
+FR:Франция
+GA:Габон
+GB:Великобритания
+GD:Гренада
+GE:Грузия
+GH:Гана
+GM:Гамбия
+GN:Гвинея
+GQ:Экваториальная Гвинея
+GR:Греция
+GT:Гватемала
+GW:Гвинея-Бисау
+GY:Гайана
+HK:Гонконг
+HN:Гондурас
+HR:Хорватия
+HT:Гаити
+HU:Венгрия
+ID:Индонезия
+IE:Ирландия
+IL:Израиль
+IN:Индия
+IQ:Ирак
+IS:Исландия
+IT:Италия
+JM:Ямайка
+JO:Иордания
+JP:Япония
+KE:Кения
+KG:Киргизия
+KH:Камбоджа
+KI:Кирибати
+KM:Коморы
+KN:Сент-Китс и Невис
+KR:Южная Корея
+KW:Кувейт
+KZ:Казахстан
+LA:Лаос
+LB:Ливан
+LC:Сент-Люсия
+LI:Лихтенштейн
+LK:Шри-Ланка
+LR:Либерия
+LS:Лесото
+LT:Литва
+LU:Люксембург
+LV:Латвия
+LY:Ливия
+MA:Марокко
+MC:Монако
+MD:Молдова
+ME:Черногория
+MG:Мадагаскар
+MH:Маршалловы Острова
+MK:Северная Македония
+ML:Мали
+MN:Монголия
+MO:Макао
+MR:Мавритания
+MT:Мальта
+MU:Маврикий
+MV:Мальдивы
+MW:Малави
+MX:Мексика
+MY:Малайзия
+MZ:Мозамбик
+NA:Намибия
+NE:Нигер
+NG:Нигерия
+NI:Никарагуа
+NL:Нидерланды
+NO:Норвегия
+NP:Непал
+NR:Науру
+NZ:Новая Зеландия
+OM:Оман
+PA:Панама
+PE:Перу
+PG:Папуа — Новая Гвинея
+PH:Филиппины
+PK:Пакистан
+PL:Польша
+PR:Пуэрто-Рико
+PS:Палестина
+PT:Португалия
+PW:Палау
+PY:Парагвай
+QA:Катар
+RO:Румыния
+RS:Сербия
+RU:Россия
+RW:Руанда
+SA:Саудовская Аравия
+SB:Соломоновы Острова
+SC:Сейшелы
+SE:Швеция
+SG:Сингапур
+SI:Словения
+SK:Словакия
+SL:Сьерра-Леоне
+SM:Сан-Марино
+SN:Сенегал
+SR:Суринам
+ST:Сан-Томе и Принсипи
+SV:Сальвадор
+SZ:Эсватини
+TD:Чад
+TG:Того
+TH:Таиланд
+TJ:Таджикистан
+TL:Восточный Тимор
+TN:Тунис
+TO:Тонга
+TR:Турция
+TT:Тринидад и Тобаго
+TV:Тувалу
+TW:Тайвань
+TZ:Танзания
+UA:Украина
+UG:Уганда
+US:США
+UY:Уругвай
+UZ:Узбекистан
+VC:Сент-Винсент и Гренадины
+VE:Венесуэла
+VN:Вьетнам
+VU:Вануату
+WS:Самоа
+ZA:ЮАР
+ZM:Замбия
+ZW:Зимбабве
+`.trim();
+    const MARKET_CATALOG = MARKET_CATALOG_SOURCE.split('\n').map((line) => {
+        const [code, name] = line.split(':');
+        return { code, name };
+    });
+    const MARKET_NAMES = new Map(MARKET_CATALOG.map((item) => [item.code, item.name]));
+    const CORE_MARKETS = ['US', 'GB', 'CA', 'MX', 'BR', 'AR', 'CL', 'CO', 'DE', 'FR', 'IT', 'ES', 'PT', 'NL', 'BE', 'AT', 'CH', 'IE', 'SE', 'NO', 'DK', 'FI', 'PL', 'CZ', 'SK', 'HU', 'RO', 'BG', 'GR', 'HR', 'RS', 'UA', 'LT', 'LV', 'EE', 'KZ', 'BY', 'RU', 'TR', 'IL', 'AE', 'SA', 'EG', 'ZA', 'NG', 'IN', 'ID', 'PH', 'MY', 'SG', 'TH', 'JP', 'KR', 'AU', 'NZ'];
+    const spotifyApi = { clientId: '', clientSecret: '', market: 'US', scope: 'all', remember: false, token: '', tokenExpiresAt: 0, trackId: '', availability: null };
+    const lyricsCache = new Map();
+    const marketCheckCache = new Map();
+
+    function apiError(status, message, reason = '') {
+        const error = new Error(message);
+        error.status = status;
+        error.reason = reason;
+        return error;
+    }
+    function base64Text(text) {
+        let binary = '';
+        new TextEncoder().encode(text).forEach((byte) => { binary += String.fromCharCode(byte); });
+        return btoa(binary);
+    }
+    function normaliseMarket(value) {
+        const code = first(value).trim().toUpperCase();
+        return /^[A-Z]{2}$/.test(code) ? code : 'US';
+    }
+    function marketLabel(code) {
+        return MARKET_NAMES.get(code) || code;
+    }
+    function marketScope() {
+        const field = $('#spotify-scope');
+        return field && field.value === 'core' ? 'core' : 'all';
+    }
+    function marketScopeCodes() {
+        return spotifyApi.scope === 'core' ? CORE_MARKETS.slice() : MARKET_CATALOG.map((item) => item.code);
+    }
+    function albumTypeLabel(value) {
+        const labels = { album: 'альбом', single: 'сингл', compilation: 'сборник', ep: 'EP' };
+        return labels[first(value)] || first(value);
+    }
+    function restrictionLabel(reason) {
+        const labels = {
+            market: 'ограничение по рынку',
+            product: 'нужна подписка Spotify Premium',
+            explicit: 'ограничение explicit-контента',
+            age_verification_required: 'требуется подтверждение возраста',
+            payment_required: 'требуется оплата'
+        };
+        return labels[first(reason)] || first(reason);
+    }
+    function apiSetStatus(message, tone = '') {
+        const status = $('#spotify-api-status');
+        if (!status) return;
+        status.textContent = message;
+        status.classList.toggle('api-status-ok', tone === 'ok');
+        status.classList.toggle('api-status-error', tone === 'error');
+    }
+    function readApiStorage(area, key) {
+        try {
+            const raw = area.getItem(key);
+            return raw ? JSON.parse(raw) : null;
+        } catch {
+            return null;
+        }
+    }
+    function applyApiConfig(data) {
+        if (!data || typeof data !== 'object') return;
+        spotifyApi.clientId = first(data.clientId);
+        spotifyApi.clientSecret = first(data.clientSecret);
+        spotifyApi.market = normaliseMarket(data.market);
+        spotifyApi.scope = data.scope === 'core' ? 'core' : 'all';
+        spotifyApi.remember = data.remember === true;
+    }
+    function loadApiConfig() {
+        const remembered = readApiStorage(localStorage, SPOTIFY.rememberKey);
+        const session = readApiStorage(sessionStorage, SPOTIFY.sessionKey);
+        if (remembered && remembered.clientId) applyApiConfig({ ...remembered, remember: true });
+        else if (session && session.clientId) applyApiConfig({ ...session, remember: false });
+        $('#spotify-client-id').value = spotifyApi.clientId;
+        $('#spotify-client-secret').value = spotifyApi.clientSecret;
+        $('#spotify-market').value = spotifyApi.market;
+        $('#spotify-scope').value = spotifyApi.scope;
+        $('#spotify-remember').checked = spotifyApi.remember;
+        if (spotifyApi.clientId) {
+            apiSetStatus(spotifyApi.remember
+                ? 'Данные API сохранены в этом браузере. Снимите галочку и нажмите «Сохранить», чтобы их удалить.'
+                : 'Данные API действуют до закрытия вкладки.', 'ok');
+        }
+    }
+    function syncApiForm() {
+        const idField = $('#spotify-client-id');
+        const secretField = $('#spotify-client-secret');
+        const marketField = $('#spotify-market');
+        if (!idField || !secretField || !marketField) return;
+        const clientId = idField.value.trim();
+        const clientSecret = secretField.value.trim();
+        if (clientId !== spotifyApi.clientId || clientSecret !== spotifyApi.clientSecret) {
+            spotifyApi.token = '';
+            spotifyApi.tokenExpiresAt = 0;
+        }
+        spotifyApi.clientId = clientId;
+        spotifyApi.clientSecret = clientSecret;
+        spotifyApi.market = normaliseMarket(marketField.value);
+        spotifyApi.scope = marketScope();
+        marketField.value = spotifyApi.market;
+    }
+    async function spotifyToken(force = false) {
+        if (!force && spotifyApi.token && Date.now() < spotifyApi.tokenExpiresAt - 20000) return spotifyApi.token;
+        if (!spotifyApi.clientId || !spotifyApi.clientSecret) throw apiError(401, 'Сначала сохраните Client ID и Client Secret приложения Spotify.');
+        spotifyApi.token = '';
+        const response = await fetch(SPOTIFY.tokenUrl, {
+            method: 'POST',
+            headers: {
+                Authorization: `Basic ${base64Text(`${spotifyApi.clientId}:${spotifyApi.clientSecret}`)}`,
+                'Content-Type': 'application/x-www-form-urlencoded'
+            },
+            body: 'grant_type=client_credentials'
+        });
+        if (!response.ok) {
+            let detail = '';
+            try { detail = first((await response.json()).error); } catch { /* тело может быть не JSON */ }
+            if (detail === 'invalid_client') throw apiError(response.status, 'Spotify отклонил Client ID или Client Secret (invalid_client). Проверьте ключи приложения.');
+            throw apiError(response.status, `Не удалось получить токен Spotify (HTTP ${response.status}${detail ? `, ${detail}` : ''}).`);
+        }
+        const data = await response.json();
+        spotifyApi.token = first(data.access_token);
+        spotifyApi.tokenExpiresAt = Date.now() + (Number(data.expires_in) || 3600) * 1000;
+        if (!spotifyApi.token) throw apiError(500, 'Spotify не вернул токен доступа.');
+        return spotifyApi.token;
+    }
+    async function spotifyRequest(path, params = {}, options = {}) {
+        const retries = Number.isFinite(options.retries) ? options.retries : 1;
+        const url = new URL(`${SPOTIFY.baseUrl}${path}`);
+        Object.entries(params).forEach(([key, value]) => {
+            if (value !== undefined && value !== null && value !== '') url.searchParams.set(key, value);
+        });
+        const send = async (token) => fetch(url.href, { headers: { Authorization: `Bearer ${token}` } });
+        let response = await send(await spotifyToken());
+        if (response.status === 401) response = await send(await spotifyToken(true));
+        if (response.ok) return response.json();
+        if (response.status === 404) throw apiError(404, 'Spotify API не нашёл трек (HTTP 404).');
+        if (response.status === 403) throw apiError(403, 'Приложение Spotify не имеет доступа к этому запросу (HTTP 403). Проверьте настройки приложения.');
+        let detail = '';
+        let reason = '';
+        if (!response.ok) {
+            try {
+                const body = await response.json();
+                detail = first(body && body.error && (body.error.message || body.error.status));
+                reason = first(body && body.error && body.error.reason);
+            } catch { /* тело может быть не JSON */ }
+        }
+        if (response.status === 429) {
+            if (reason === 'QUOTA_EXCEEDED') {
+                throw apiError(429, 'Квота Spotify API для приложения исчерпана. Лимит сбрасывается автоматически, обычно в течение суток: до этого поиск и проверка рынков не работают.', reason);
+            }
+            if (retries > 0) {
+                await new Promise((resolve) => setTimeout(resolve, 20000));
+                return spotifyRequest(path, params, { ...options, retries: retries - 1 });
+            }
+            const retry = Number(response.headers.get('Retry-After'));
+            throw apiError(429, `Spotify ограничил частоту запросов (HTTP 429)${Number.isFinite(retry) && retry > 0 ? `. Повторите через ${retry} с.` : '. Повторите позже.'}`, reason);
+        }
+        throw apiError(response.status, `Spotify API вернул HTTP ${response.status}${detail ? `: ${detail}` : ''}.`, reason);
+    }
+    function spotifyTrackIdFromText(value) {
+        const text = first(value).trim();
+        if (!text) return '';
+        const uriMatch = text.match(/^spotify:track:([A-Za-z0-9]{22})$/i);
+        if (uriMatch) return uriMatch[1];
+        const urlMatch = text.match(/^https?:\/\/(?:open\.)?spotify\.com\/(?:intl-[a-z-]+\/)?track\/([A-Za-z0-9]{22})(?:[?#/].*)?$/i);
+        if (urlMatch) return urlMatch[1];
+        if (/^[A-Za-z0-9]{22}$/.test(text)) return text;
+        return '';
+    }
+    async function resolveSpotifyTrack(id) {
+        const market = normaliseMarket(spotifyApi.market);
+        let track = null;
+        try {
+            track = await spotifyRequest(`/tracks/${encodeURIComponent(id)}`);
+        } catch (error) {
+            if (error.status !== 404) throw error;
+        }
+        if (track) return { track, market, marketBlocked: false };
+        try {
+            track = await spotifyRequest(`/tracks/${encodeURIComponent(id)}`, { market });
+        } catch (error) {
+            if (error.status === 404) return { track: null, market };
+            throw error;
+        }
+        return { track, market, marketBlocked: true };
+    }
+    async function spotifySearchTracks(query) {
+        const data = await spotifyRequest('/search', { q: query, type: 'track', limit: 10 });
+        return asArray(data && data.tracks && data.tracks.items);
+    }
+    function apiMetaRow(label, value) {
+        return value ? `<dt>${escapeHtml(label)}</dt><dd>${value}</dd>` : '';
+    }
+    function renderSpotifyCandidates(items) {
+        const rows = items.map((item) => {
+            const artists = asArray(item.artists).map((artist) => artist && artist.name).filter(Boolean).join(', ');
+            const album = item.album && item.album.name ? item.album.name : '';
+            const cover = safeHttpUrl(((item.album && asArray(item.album.images)[0]) || {}).url);
+            const meta = [artists, album, formatDuration(item.duration_ms)].filter(Boolean).join(' · ');
+            return `<button class="api-candidate" type="button" data-spotify-track="${escapeHtml(item.id)}">
+                ${cover ? `<img class="api-candidate-cover" src="${escapeHtml(cover)}" alt="" loading="lazy">` : '<span class="api-candidate-cover"></span>'}
+                <span class="api-candidate-text"><span class="api-candidate-title">${escapeHtml(first(item.name, 'Без названия'))}${item.explicit ? ' <span class="api-badge api-badge-warn">Explicit</span>' : ''}</span><span class="api-candidate-sub">${escapeHtml(meta || 'Данные не заполнены')}</span></span>
+            </button>`;
+        }).join('');
+        $('#spotify-result').innerHTML = `<p class="field-hint">Найдено вариантов: ${items.length}. Выберите трек — загрузятся карточка, доступность по рынкам и текст.</p><div class="api-candidate-list">${rows}</div>`;
+    }
+    function renderSpotifyTrackCard(track, detail = {}) {
+        const album = track.album || {};
+        const artists = asArray(track.artists).map((artist) => artist && artist.name).filter(Boolean);
+        const cover = safeHttpUrl((asArray(album.images)[0] || {}).url);
+        const externalUrl = safeHttpUrl((track.external_urls || {}).spotify) || `https://open.spotify.com/track/${encodeURIComponent(first(track.id))}`;
+        const externalIds = track.external_ids || {};
+        const badges = [];
+        if (track.explicit) badges.push('<span class="api-badge api-badge-warn">Explicit</span>');
+        if (detail.marketBlocked) badges.push(`<span class="api-badge api-badge-bad">Недоступен в ${escapeHtml(detail.market)}</span>`);
+        if (track.is_playable === false) badges.push('<span class="api-badge api-badge-bad">Недоступен этому API-клиенту</span>');
+        if (track.restrictions && track.restrictions.reason) badges.push(`<span class="api-badge api-badge-warn">${escapeHtml(restrictionLabel(track.restrictions.reason))}</span>`);
+        if (track.is_local) badges.push('<span class="api-badge">Локальный файл</span>');
+        if (detail.market) badges.push(`<span class="api-badge">Запрос: рынок ${escapeHtml(detail.market)}</span>`);
+        const previewUrl = safeHttpUrl(track.preview_url);
+        const rows = [
+            apiMetaRow('Исполнители', escapeHtml(artists.join(', '))),
+            apiMetaRow('Альбом', album.name ? `${escapeHtml(album.name)}${album.album_type ? ` · ${escapeHtml(albumTypeLabel(album.album_type))}` : ''}${album.total_tracks ? ` · треков ${escapeHtml(album.total_tracks)}` : ''}` : ''),
+            apiMetaRow('Релиз', escapeHtml(album.release_date)),
+            apiMetaRow('Длительность', track.duration_ms ? `${escapeHtml(formatDuration(track.duration_ms))} · ${escapeHtml(track.duration_ms)} мс` : ''),
+            apiMetaRow('Позиция', track.track_number ? `${escapeHtml(track.track_number)}${track.disc_number ? ` · диск ${escapeHtml(track.disc_number)}` : ''}` : ''),
+            apiMetaRow('ISRC', escapeHtml(externalIds.isrc)),
+            apiMetaRow('UPC / EAN', escapeHtml(externalIds.upc || externalIds.ean)),
+            apiMetaRow('Spotify ID', `<code class="api-code">${escapeHtml(track.id)}</code>`),
+            apiMetaRow('Популярность', Number.isFinite(track.popularity) ? `${escapeHtml(track.popularity)} из 100` : ''),
+            apiMetaRow('Ссылка', link(externalUrl, 'Открыть в Spotify')),
+            apiMetaRow('Превью', previewUrl ? `<audio class="api-preview" controls preload="none"><source src="${escapeHtml(previewUrl)}" type="audio/mpeg"></audio>` : '')
+        ].filter(Boolean).join('');
+        $('#spotify-result').innerHTML = `<div class="api-track">
+            <div class="api-track-head">
+                ${cover ? `<img class="api-cover" src="${escapeHtml(cover)}" alt="">` : ''}
+                <div class="api-track-headings">
+                    <div class="track-title">${escapeHtml(first(track.name, 'Без названия'))}</div>
+                    <div class="track-artist">${escapeHtml(artists.join(', ') || 'Исполнитель не указан')}</div>
+                    ${album.name ? `<div class="track-album">${escapeHtml(album.name)}</div>` : ''}
+                    <div class="api-badges">${badges.join('')}</div>
+                </div>
+            </div>
+            <dl class="api-meta">${rows}</dl>
+            <div class="api-section"><h3>Доступность по регионам</h3><div id="api-markets" class="api-markets"></div></div>
+            <div class="api-section"><h3>Текст трека</h3><div id="api-lyrics" class="api-lyrics"></div></div>
+        </div>`;
+    }
+    function marketPlan() {
+        const plan = marketScopeCodes().map((code, index) => ({ code, label: marketLabel(code), order: index }));
+        const market = normaliseMarket(spotifyApi.market);
+        if (market && !plan.some((item) => item.code === market)) plan.unshift({ code: market, label: marketLabel(market), order: -1 });
+        return plan;
+    }
+    function marketChipsMarkup(items) {
+        return items.map((item) => `<span class="market-chip market-chip-${item.available === true ? 'available' : item.available === false ? 'unavailable' : 'unknown'}" title="${escapeHtml(item.label)}">${escapeHtml(item.code)}</span>`).join('');
+    }
+    function marketNamesLine(prefix, items) {
+        if (!items.length || items.length > 60) return '';
+        return `<p class="field-hint">${escapeHtml(prefix)}: ${escapeHtml(items.map((item) => `${item.label} (${item.code})`).join(', '))}.</p>`;
+    }
+    function renderMarketSection() {
+        const host = document.querySelector('#api-markets');
+        const availability = spotifyApi.availability;
+        if (!host || !availability || availability.id !== spotifyApi.trackId) return;
+        const market = normaliseMarket(spotifyApi.market);
+        if (availability.full) {
+            const available = availability.full.slice().sort().map((code) => ({ code, label: marketLabel(code), available: true }));
+            const availableCodes = new Set(available.map((item) => item.code));
+            const missing = MARKET_CATALOG
+                .filter((item) => !availableCodes.has(item.code))
+                .map((item) => ({ code: item.code, label: item.name, available: false }));
+            host.innerHTML = `
+                <p class="field-hint api-market-summary">Spotify API вернул список доступных рынков: ${available.length}. В рынке ${escapeHtml(market)}: ${availableCodes.has(market) ? 'доступен' : 'недоступен'}. Недоступен в ${missing.length} из ${MARKET_CATALOG.length} проверяемых регионов.</p>
+                <div class="api-market-chips api-market-chips-scroll">${marketChipsMarkup(available)}${marketChipsMarkup(missing)}</div>
+                ${marketNamesLine('Доступен в', available)}
+                ${marketNamesLine('Недоступен в', missing)}
+                <p class="field-hint">Зелёные чипы — трек доступен, серые — недоступен.</p>`;
+            return;
+        }
+        const ordered = availability.results.slice().sort((left, right) => left.order - right.order);
+        const available = ordered.filter((item) => item.available === true);
+        const unavailable = ordered.filter((item) => item.available === false);
+        const unknown = ordered.filter((item) => item.available !== true && item.available !== false);
+        const summary = availability.loading
+            ? `Проверяю регионы: ${ordered.length} из ${availability.total}…`
+            : `Проверено регионов: ${ordered.length} из ${availability.total}. Доступен: ${available.length}, недоступен: ${unavailable.length}${unknown.length ? `, без ответа: ${unknown.length}` : ''}.`;
+        const noneAvailable = !availability.loading && !available.length && !unknown.length;
+        const complete = !availability.loading && ordered.length === availability.total;
+        const cacheNote = availability.cachedAt && !availability.loading
+            ? ` Результат сохранён в этой вкладке: ${escapeHtml(new Date(availability.cachedAt).toLocaleTimeString('ru-RU'))}.`
+            : '';
+        host.innerHTML = `
+            <p class="field-hint api-market-summary">${escapeHtml(summary)}${noneAvailable ? ' Трек недоступен ни в одном проверенном регионе.' : ''}${cacheNote}</p>
+            <div class="api-market-chips api-market-chips-scroll">${marketChipsMarkup(available)}${marketChipsMarkup(unavailable)}${marketChipsMarkup(unknown)}</div>
+            ${marketNamesLine('Доступен в', available)}
+            ${marketNamesLine('Недоступен в', unavailable)}
+            ${availability.error ? `<p class="field-hint api-status-error">${escapeHtml(availability.error)}</p>` : ''}
+            <p class="field-hint">Зелёные чипы — трек доступен, серые — недоступен${unknown.length ? ', пунктир — ответа нет' : ''}. ${escapeHtml(spotifyApi.scope === 'core' ? 'Проверены основные регионы; для полного списка выберите «Все 185».' : 'Проверены все регионы каталога.')} Россия не входит в действующие рынки Spotify и проверяется для справки.</p>
+            ${availability.loading ? '' : `<button class="button api-market-refresh" type="button" data-api-action="markets"${complete ? ' data-api-fresh="1"' : ''}>${complete ? 'Проверить заново' : 'Продолжить проверку'}</button>`}`;
+    }
+    async function startMarketCheck(trackId, force = false) {
+        const cacheKey = `${trackId}|${spotifyApi.scope}`;
+        const cached = force ? null : marketCheckCache.get(cacheKey);
+        if (cached && cached.complete) {
+            spotifyApi.availability = { id: trackId, loading: false, results: cached.results.slice(), total: cached.total, cachedAt: cached.cachedAt };
+            renderMarketSection();
+            return;
+        }
+        const known = cached ? cached.results.filter((item) => item.available === true || item.available === false) : [];
+        const knownCodes = new Set(known.map((item) => item.code));
+        const plan = marketPlan().filter((item) => !knownCodes.has(item.code));
+        const availability = { id: trackId, loading: true, results: known, total: known.length + plan.length, plan, cachedAt: cached ? cached.cachedAt : '' };
+        spotifyApi.availability = availability;
+        renderMarketSection();
+        const queue = plan.slice();
+        const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+        // Пауза между запросами: полный проход не должен упираться в лимит 30-секундного окна.
+        const pace = { next: 0, interval: 240 };
+        const throttle = async () => {
+            const now = Date.now();
+            const wait = Math.max(0, pace.next - now);
+            pace.next = Math.max(now, pace.next) + pace.interval;
+            if (wait) await sleep(wait);
+        };
+        const gate = { until: 0 };
+        const waitGate = async () => {
+            while (Date.now() < gate.until) await sleep(Math.min(500, gate.until - Date.now()));
+        };
+        const worker = async () => {
+            while (queue.length && spotifyApi.availability === availability && !availability.stopped) {
+                const item = queue.shift();
+                let attempts = 0;
+                while (true) {
+                    await waitGate();
+                    await throttle();
+                    if (spotifyApi.availability !== availability) return;
+                    try {
+                        const track = await spotifyRequest(`/tracks/${encodeURIComponent(trackId)}`, { market: item.code }, { retries: 0 });
+                        const blocked = track.is_playable === false || (track.restrictions && track.restrictions.reason === 'market');
+                        availability.results.push({ ...item, available: !blocked });
+                        break;
+                    } catch (error) {
+                        if (error.status === 429 && error.reason !== 'QUOTA_EXCEEDED' && attempts < 1) {
+                            attempts += 1;
+                            pace.interval = Math.min(pace.interval * 2, 1200);
+                            gate.until = Math.max(gate.until, Date.now() + 12000);
+                            continue;
+                        }
+                        if (error.status === 429 && error.reason === 'QUOTA_EXCEEDED') {
+                            availability.stopped = true;
+                            availability.error = error.message;
+                            return;
+                        }
+                        if (error.status === 429) availability.results.push({ ...item, available: null, label: `${item.label} — лимит API` });
+                        else if (error.status === 404 || error.status === 400) availability.results.push({ ...item, available: false });
+                        else availability.results.push({ ...item, available: null, label: `${item.label} — ${error.message}` });
+                        break;
+                    }
+                }
+                if (spotifyApi.availability === availability) renderMarketSection();
+            }
+        };
+        await Promise.all([...Array(2)].map(worker));
+        availability.loading = false;
+        if (availability.stopped) availability.error = availability.error || 'Проверка остановлена лимитом Spotify API.';
+        const complete = availability.results.length === availability.total && availability.results.every((item) => item.available === true || item.available === false);
+        if (availability.results.length) {
+            marketCheckCache.set(cacheKey, { results: availability.results.slice(), total: availability.total, cachedAt: availability.cachedAt || new Date().toISOString(), complete });
+        }
+        if (spotifyApi.availability === availability) renderMarketSection();
+    }
+    function stripLrc(value) {
+        return first(value)
+            .split('\n')
+            .map((line) => line.replace(/^\[[^\]]*\]\s*/g, ''))
+            .join('\n')
+            .trim();
+    }
+    function lyricsEntryFromRecord(record) {
+        if (!record || typeof record !== 'object') return { status: 'missing' };
+        if (record.instrumental) return { status: 'instrumental' };
+        const plain = typeof record.plainLyrics === 'string' ? record.plainLyrics.trim() : '';
+        const text = plain || stripLrc(record.syncedLyrics);
+        if (!text) return { status: 'missing' };
+        return { status: 'ok', text, synced: !plain && !!record.syncedLyrics };
+    }
+    async function fetchLyrics(track) {
+        const artists = asArray(track.artists).map((artist) => artist && artist.name).filter(Boolean);
+        const headers = { 'Lrclib-Client': 'Spotify Track Review v1.2.1 (local tool)' };
+        const params = new URLSearchParams({ track_name: first(track.name) });
+        if (artists.length) params.set('artist_name', artists[0]);
+        if (track.album && track.album.name) params.set('album_name', track.album.name);
+        if (track.duration_ms) params.set('duration', String(Math.round(Number(track.duration_ms) / 1000)));
+        let response = await fetch(`${SPOTIFY.lyricsUrl}/get?${params.toString()}`, { headers });
+        if (response.ok) return lyricsEntryFromRecord(await response.json());
+        if (response.status !== 404) throw new Error(`LRCLIB ответил HTTP ${response.status}`);
+        const search = new URLSearchParams({ track_name: first(track.name) });
+        if (artists.length) search.set('artist_name', artists.join(' '));
+        response = await fetch(`${SPOTIFY.lyricsUrl}/search?${search.toString()}`, { headers });
+        if (!response.ok) throw new Error(`LRCLIB ответил HTTP ${response.status}`);
+        const items = asArray(await response.json());
+        if (!items.length) return { status: 'missing' };
+        const closest = items.find((item) => item.duration && track.duration_ms && Math.abs(item.duration * 1000 - Number(track.duration_ms)) < 3000);
+        return lyricsEntryFromRecord(closest || items[0]);
+    }
+    function lyricsMarkup(entry, trackId) {
+        const note = '<p class="field-hint">Источник текста — открытая база LRCLIB, не Spotify. Текст может относиться к другой версии трека.</p>';
+        if (entry.status === 'instrumental') return `${note}<p class="api-lyrics-note">Инструментальная запись: текст не предусмотрен.</p>`;
+        if (entry.status === 'missing') return `${note}<p class="api-lyrics-note">В LRCLIB нет текста для этого трека.</p><p class="field-hint">${link(`https://open.spotify.com/track/${encodeURIComponent(trackId)}`, 'Открыть трек в Spotify')}</p>`;
+        if (entry.status === 'error') return `${note}<p class="api-lyrics-note">Не удалось загрузить текст: ${escapeHtml(entry.message)}.</p>`;
+        return `${note}<pre class="lyrics-text">${escapeHtml(entry.text)}</pre>`;
+    }
+    async function startLyrics(trackId, track) {
+        const host = document.querySelector('#api-lyrics');
+        if (!host || trackId !== spotifyApi.trackId) return;
+        let entry = lyricsCache.get(trackId);
+        if (!entry) {
+            host.innerHTML = '<p class="field-hint">Загружаю текст из LRCLIB…</p>';
+            try {
+                entry = await fetchLyrics(track);
+            } catch (error) {
+                entry = { status: 'error', message: error.message };
+            }
+            if (entry.status !== 'error') lyricsCache.set(trackId, entry);
+        }
+        if (trackId !== spotifyApi.trackId) return;
+        const current = document.querySelector('#api-lyrics');
+        if (current) current.innerHTML = lyricsMarkup(entry, trackId);
+    }
+    async function renderSpotifyTrack(id) {
+        const trackId = first(id).trim();
+        if (!trackId) return;
+        syncApiForm();
+        spotifyApi.trackId = '';
+        spotifyApi.availability = null;
+        $('#spotify-result').innerHTML = '<p class="no-data">Запрашиваю карточку трека в Spotify…</p>';
+        let detail;
+        try {
+            detail = await resolveSpotifyTrack(trackId);
+        } catch (error) {
+            $('#spotify-result').innerHTML = `<p class="no-data">${escapeHtml(error.message)}</p>`;
+            return;
+        }
+        if (!detail || !detail.track) {
+            $('#spotify-result').innerHTML = `<p class="no-data">Spotify API не вернул трек ${escapeHtml(trackId)}: он удалён из каталога или недоступен этому приложению. Это не доказывает отсутствие трека в Spotify — проверьте поиск по названию.</p>`;
+            return;
+        }
+        spotifyApi.trackId = first(detail.track.id) || trackId;
+        renderSpotifyTrackCard(detail.track, detail);
+        const fullMarkets = asArray(detail.track.available_markets).map((code) => first(code)).filter(Boolean);
+        if (fullMarkets.length) {
+            spotifyApi.availability = { id: spotifyApi.trackId, full: fullMarkets, loading: false, results: [], total: fullMarkets.length, stopped: false };
+            renderMarketSection();
+        } else {
+            void startMarketCheck(spotifyApi.trackId);
+        }
+        void startLyrics(spotifyApi.trackId, detail.track);
+    }
+    async function runSpotifyLookup(rawValue) {
+        const value = first(rawValue).trim();
+        if (!value) {
+            $('#spotify-result').innerHTML = '<p class="no-data">Введите ссылку Spotify, ID или название трека.</p>';
+            return;
+        }
+        syncApiForm();
+        if (!spotifyApi.clientId || !spotifyApi.clientSecret) {
+            apiSetStatus('Нужны Client ID и Client Secret приложения Spotify.', 'error');
+            $('#spotify-result').innerHTML = '<p class="no-data">Сначала сохраните Client ID и Client Secret приложения Spotify.</p>';
+            return;
+        }
+        const trackId = spotifyTrackIdFromText(value);
+        if (trackId) { await renderSpotifyTrack(trackId); return; }
+        $('#spotify-result').innerHTML = '<p class="no-data">Ищу трек в Spotify…</p>';
+        try {
+            const items = await spotifySearchTracks(value);
+            if (!items.length) {
+                $('#spotify-result').innerHTML = `<p class="no-data">Поиск не вернул треков для «${escapeHtml(value)}». Уточните название, добавьте исполнителя или вставьте ссылку.</p>`;
+                return;
+            }
+            renderSpotifyCandidates(items);
+        } catch (error) {
+            $('#spotify-result').innerHTML = `<p class="no-data">${escapeHtml(error.message)}</p>`;
+        }
+    }
+    async function saveApiConfig() {
+        syncApiForm();
+        if (!spotifyApi.clientId || !spotifyApi.clientSecret) {
+            apiSetStatus('Введите Client ID и Client Secret приложения Spotify.', 'error');
+            return;
+        }
+        const remember = $('#spotify-remember').checked;
+        spotifyApi.remember = remember;
+        const payload = JSON.stringify({ clientId: spotifyApi.clientId, clientSecret: spotifyApi.clientSecret, market: spotifyApi.market, scope: spotifyApi.scope, remember });
+        try {
+            if (remember) {
+                localStorage.setItem(SPOTIFY.rememberKey, payload);
+                sessionStorage.removeItem(SPOTIFY.sessionKey);
+            } else {
+                sessionStorage.setItem(SPOTIFY.sessionKey, payload);
+                localStorage.removeItem(SPOTIFY.rememberKey);
+            }
+        } catch {
+            apiSetStatus('Браузер запретил сохранение: ключи останутся только в памяти вкладки.', 'error');
+            return;
+        }
+        apiSetStatus(remember
+            ? `Данные API сохранены в этом браузере, рынок: ${spotifyApi.market}. Проверяю ключи в Spotify…`
+            : `Данные API сохранены до закрытия вкладки, рынок: ${spotifyApi.market}. Проверяю ключи в Spotify…`);
+        try {
+            await spotifyToken(true);
+            apiSetStatus(remember
+                ? `Ключи рабочие. Данные API сохранены в этом браузере, рынок: ${spotifyApi.market}.`
+                : `Ключи рабочие. Данные API действуют до закрытия вкладки, рынок: ${spotifyApi.market}.`, 'ok');
+        } catch (error) {
+            apiSetStatus(error.message, 'error');
+        }
+    }
+    function forgetApiConfig() {
+        try {
+            localStorage.removeItem(SPOTIFY.rememberKey);
+            sessionStorage.removeItem(SPOTIFY.sessionKey);
+        } catch { /* хранилище недоступно */ }
+        spotifyApi.clientSecret = '';
+        spotifyApi.token = '';
+        spotifyApi.tokenExpiresAt = 0;
+        spotifyApi.remember = false;
+        $('#spotify-client-id').value = spotifyApi.clientId;
+        $('#spotify-client-secret').value = '';
+        $('#spotify-remember').checked = false;
+        apiSetStatus('Сохранённые данные API удалены. Поле Client Secret очищено.', 'ok');
+    }
     loadSaved();
+    loadApiConfig();
+    collection=mountCollection({
+        showAutomatic,isAuto:()=>automatic,
+        candidateId,
+        candidates:t=>effectiveCandidates(t).filter(c=>!c.synthetic),
+        tracks:()=>state.tracks,
+        decisions:()=>buildContractDecisions().lines,
+        history:()=>Object.values(state.decisions).flatMap(saved=>{
+            const prior=Object.entries(saved.candidate_decisions||{}).map(([id,d])=>({...d,spotify_ids:[id]}));
+            if(saved.source_decision)prior.push(saved.source_decision);
+            return prior;
+        }),
+        ready:()=>!!(spotifyApi.clientId && spotifyApi.clientSecret),
+        request:async query=>{
+            const data=await spotifyRequest('/search',{q:query,type:'track',limit:10,market:spotifyApi.market},{retries:0});
+            return data?.tracks?.items;
+        },
+        validate:lines=>{
+            const records=lines.map((value,i)=>({value,line:i+1}));
+            const issues=validateContractFile(CONTRACT.decisionsSchema,records);
+            const error=issues.find(issue=>issue.severity==='error');
+            if(error)throw Error(formatIssue(error));
+        },
+        open:rows=>importContractFile(CONTRACT.queueSchema,rows.map((value,i)=>({value,line:i+1})),[]),
+        downloadText,downloadJson
+    });
     document.querySelectorAll('[data-app-tab]').forEach((button) => button.addEventListener('click', () => {
         activeTab = button.dataset.appTab;
+        $('#auto-filters').hidden=!automatic||activeTab!=='review';
         document.querySelectorAll('[data-app-tab]').forEach((tab) => tab.classList.toggle('active', tab === button));
         render();
     }));
@@ -1280,16 +2187,38 @@
         event.preventDefault();
         void renderReplacementPlayer($('#replacement-id').value);
     });
+    $('#spotify-api-form').addEventListener('submit', (event) => {
+        event.preventDefault();
+        void saveApiConfig();
+    });
+    $('#spotify-forget').addEventListener('click', forgetApiConfig);
+    $('#spotify-search').addEventListener('submit', (event) => {
+        event.preventDefault();
+        void runSpotifyLookup($('#spotify-query').value);
+    });
+    $('#spotify-scope').addEventListener('change', () => {
+        spotifyApi.scope = marketScope();
+    });
+    $('#spotify-result').addEventListener('click', (event) => {
+        const target = event.target instanceof Element ? event.target : null;
+        if (!target) return;
+        const candidate = target.closest('[data-spotify-track]');
+        if (candidate) { void renderSpotifyTrack(candidate.dataset.spotifyTrack); return; }
+        const action = target.closest('[data-api-action]');
+        if (action && action.dataset.apiAction === 'markets' && spotifyApi.trackId) void startMarketCheck(spotifyApi.trackId, action.dataset.apiFresh === '1');
+    });
+    $('#spotify-result').addEventListener('error', (event) => {
+        const image = event.target;
+        if (image instanceof HTMLImageElement && (image.classList.contains('api-cover') || image.classList.contains('api-candidate-cover'))) {
+            image.classList.add('api-image-missing');
+        }
+    }, true);
     $('#queue-search').addEventListener('input', (event) => {
-        state.search = event.target.value;
+        page=0; state.search = event.target.value;
         renderList();
     });
-    $('#import-file').addEventListener('change',  (event)  =>  importFile(event.target.files[0]));
-    $('#empty-import-file').addEventListener('change',  (event)  =>  importFile(event.target.files[0]));
-    $('#import-decisions-file').addEventListener('change', (event) => {
-        importDecisionsFile(event.target.files[0]);
-        event.target.value = '';
-    });
+    $('#import-file').addEventListener('change', importSelected);
+    $('#empty-import-file').addEventListener('change', importSelected);
     $('#export-button').addEventListener('click',  exportDecisions);
     $('#contract-export-button').addEventListener('click', exportContractDecisions);
     $('#partner-export-button').addEventListener('click', exportPartnerImport);
